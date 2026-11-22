@@ -2,6 +2,46 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-11-22-how",
+   "date": "2026-11-22",
+   "kind": "how",
+   "title": "可變氣門正時：如何讓引擎呼吸更靈活",
+   "lede": "它是隨引擎轉速與運作狀況，主動改變氣門開閉時機的技術，能兼顧省油、低排污與動力表現。",
+   "sections": [
+    {
+     "h": "為什麼氣門時機需要改變",
+     "p": [
+      "活塞式引擎靠氣門進氣與排氣。傳統引擎的氣門開閉時機是固定的，但引擎在不同轉速下的需求完全不同：低轉速需要氣門適時關閉以維持燃燒效率，高速運轉時則需要吸入大量空氣。如果時機固定，就必須向性能或油耗妥協，無法在所有轉速下都發揮最佳效率。"
+     ]
+    },
+    {
+     "h": "凸輪軸如何動態調節",
+     "p": [
+      "引擎內部通常由凸輪軸推動氣門。最常見的凸輪相位調整，是改變凸輪軸相對於曲軸的角度，讓氣門提早或延後開啟與關閉。早期系統多採分段調整，例如轉速高於特定數值才切換設定；現在先進的系統則能無段連續調節，隨時對應當下的轉速與工況。",
+      "透過調整氣門時機，例如延後或提早關閉進氣門，能減少引擎的泵氣損失並降低氮氧化物排放，甚至調整排氣門也能留下部分廢氣，達到類似廢氣再循環的效果。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "這項技術讓引擎不再需要在低速扭力與高速動力之間二選一。在市區低負載行駛時能提高燃油經濟性並減少污染，當需要加速拉高轉速時，又能讓氣門配合進氣需求，兼顧日常省油與順暢的動力輸出。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Variable valve timing",
+     "url": "https://en.wikipedia.org/wiki/Variable_valve_timing"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%AF%E5%8F%98%E6%B0%94%E9%97%A8%E6%AD%A3%E6%97%B6"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/K20_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "Joe Flores／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
    "id": "2026-11-21-new",
    "date": "2026-11-21",
    "kind": "new",
@@ -1034,5 +1074,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-11-21T03:14:41.471Z"
+ "updated": "2026-11-22T02:13:42.614Z"
 }
