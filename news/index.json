@@ -2,6 +2,71 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-11-25-lux",
+   "date": "2026-11-25",
+   "kind": "lux",
+   "title": "LFA",
+   "lede": "這是 Lexus 耗費多年打造的限量超跑，搭載令人震撼的 V10 自然進氣引擎與碳纖維車體，是日本車壇的極致工藝代表。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Lexus LFA 的開發計畫最早從 2000 年就已經展開，原本是為了展現豐田集團與旗下 Lexus 品牌的性能實力而生的概念車。歷經多年的測試與修改，車身大量採用碳纖維增強複合型聚合物（CFRP），不僅大幅減輕車身重量，也具備極佳的車體剛性。",
+      "這台車最大的亮點之一，就是由豐田與山葉共同開發的 4.8 升 V10 自然進氣引擎。這具引擎的拉轉速度極快，甚至快到傳統機械儀表無法即時反應，因此必須改用數位儀表盤。它的排氣聲浪更經過山葉特別調校，被工程師形容為如同一級方程式賽車般的天使之聲。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "LFA 擁有流線的雙門跑車造型，車尾配置了能自動調節的尾翼來提升高速行駛時的穩定性。車尾下方採用醒目的三出排氣管設計，並以倒三角形的方式排列，搭配獨特的輪圈造型與車身線條，散發出濃厚的超級跑車氣息。"
+     ]
+    }
+   ],
+   "make": "Lexus",
+   "specs": [
+    [
+     "生產年份",
+     "2010至2012"
+    ],
+    [
+     "產量",
+     "500輛"
+    ],
+    [
+     "引擎",
+     "4.8 L 1LR-GUE V10"
+    ],
+    [
+     "馬力",
+     "560 PS (553 hp)"
+    ],
+    [
+     "扭力",
+     "480 Nm"
+    ],
+    [
+     "0–97 km/h加速",
+     "3.6 秒"
+    ],
+    [
+     "極速",
+     "325 km/h"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Lexus LFA",
+     "url": "https://en.wikipedia.org/wiki/Lexus_LFA"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%87%8C%E5%BF%97LFA"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lexus_LFA_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "Tennen-Gas／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
    "id": "2026-11-22-how",
    "date": "2026-11-22",
    "kind": "how",
@@ -1074,5 +1139,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-11-22T02:13:42.614Z"
+ "updated": "2026-11-25T04:54:46.302Z"
 }

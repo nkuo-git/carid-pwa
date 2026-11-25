@@ -1,6 +1,12 @@
 {
  "used": [
   {
+   "kind": "lux",
+   "k": "Lexus LFA",
+   "t": "LFA",
+   "d": "2026-11-25"
+  },
+  {
    "kind": "how",
    "k": "Variable valve timing",
    "t": "可變氣門正時：如何讓引擎呼吸更靈活",
