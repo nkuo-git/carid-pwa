@@ -2,6 +2,29 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-11-28-new",
+   "date": "2026-11-28",
+   "kind": "new",
+   "title": "Toyota全新Innova Hycross發表",
+   "lede": "Toyota發表全新Innova Hycross，採2.0升油電並支援酒精燃料。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "Toyota 發表了全新 Innova Hycross，這次特別將油電動力與彈性燃料技術結合。新車搭載在地生產的 2.0 升油電系統，最大的特色在於具備廣泛的燃料相容性，可以對應 E20 到 E85 的酒精汽油燃料。這套油電動力不僅兼顧節能特性，也讓車輛在使用不同比例的生質燃料時更具彈性。",
+      "在實用機能與操駕方面，全新 Innova Hycross 具備三種駕駛模式，讓駕駛能依照當下的路況自由切換。車內空間同樣維持靈活配置，原廠規劃了七人座與八人座兩種座椅設定，滿足多人乘載的空間需求。對於常常需要載著全家大小出門的買家來說，這款多座油電車款相當符合日常需求。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/816967/toyota-innova-hycross-flex-hybrid/"
+    }
+   ],
+   "img": "https://cdn.motor1.com/images/mgl/g42xmg/s3/toyota-innova-hycross-flex-fuel-hybrid-india.jpg"
+  },
+  {
    "id": "2026-11-25-lux",
    "date": "2026-11-25",
    "kind": "lux",
@@ -1139,5 +1162,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-11-25T04:54:46.302Z"
+ "updated": "2026-11-28T03:54:48.448Z"
 }
