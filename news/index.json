@@ -2,6 +2,47 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-11-29-how",
+   "date": "2026-11-29",
+   "kind": "how",
+   "title": "ESC 電子車身動態穩定系統：救命的防滑神隊友",
+   "lede": "當你在濕滑路面不小心打滑或轉向失控時，ESC 會自動幫你踩煞車、調整動力，把車子拉回你想去的方向。",
+   "sections": [
+    {
+     "h": "它在做什麼",
+     "p": [
+      "開車在路上，最怕遇到路面濕滑或是緊急閃避時車子打滑。這時候，車上的電子穩定控制系統就會默默跳出來幫忙。英文常叫做 Electronic stability control，有些車廠也會叫它 ESP 或 DSC。",
+      "根據統計，這項技術能減少相當大比例的致命車禍，也因為這樣，許多國家像是美國、歐盟跟加拿大，後來都規定新車一定要標配這個防滑系統。"
+     ]
+    },
+    {
+     "h": "怎麼運作",
+     "p": [
+      "平常開車時，系統會一直默默盯著方向盤轉的角度，還有車子實際上往哪裡開。如果它發現車子開始不聽話、出現轉向不足或是轉向過度時，就會馬上介入。",
+      "它會自動對特定的車輪個別施加煞車，製造出轉向的力量來對抗打滑，同時有些系統也會減少引擎的動力，幫助車子回到駕駛想要的方向。不管是乾柏油路還是結冰的路面，它都能運作。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "這套系統反應比一般駕駛還要快，常常在你還沒意識到車子快失控之前，它就已經把車身救回來了。不過要注意的是，它並不是讓你在過彎時跑得更快，而是幫你在濕滑路面上減少失控的機會。各個車廠對這套系統也有不同的名字，像 GM 集團叫 StabiliTrak，Ford 叫 AdvanceTrac，但基本原理都是一樣的。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Electronic stability control",
+     "url": "https://en.wikipedia.org/wiki/Electronic_stability_control"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E7%94%B5%E5%AD%90%E7%A8%B3%E5%AE%9A%E7%A8%8B%E5%BA%8F"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kontrollleuchte_ESP_2_black.svg/1280px-Kontrollleuchte_ESP_2_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "de:Benutzer:chris828／Copyrighted free use，Wikimedia Commons"
+  },
+  {
    "id": "2026-11-28-new",
    "date": "2026-11-28",
    "kind": "new",
@@ -1162,5 +1203,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-11-28T03:54:48.448Z"
+ "updated": "2026-11-29T03:03:13.442Z"
 }
