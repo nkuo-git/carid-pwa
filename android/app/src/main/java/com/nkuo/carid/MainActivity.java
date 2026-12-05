@@ -599,6 +599,17 @@ public class MainActivity extends Activity {
       return cam == null ? "" : cam.end(keep);
     }
 
+    /** 錄完（新版）：馬上回來，背景把影片整理好放進相簿，好了叫網頁的 window.caridVideoSaved(id, 網址)。 */
+    @JavascriptInterface
+    public void videoFinish(boolean keep, String id) {
+      if (cam == null) cam = new CamSaver(MainActivity.this);
+      cam.endAsync(keep, (uri) -> runOnUiThread(() -> {
+        if (web != null) {
+          web.evaluateJavascript("window.caridVideoSaved&&window.caridVideoSaved(" + JSONObject.quote(id) + "," + JSONObject.quote(uri) + ")", null);
+        }
+      }));
+    }
+
     @JavascriptInterface
     public void videoOpen(String uri) { runOnUiThread(() -> openVideo(uri, false)); }
 

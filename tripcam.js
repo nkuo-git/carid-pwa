@@ -506,8 +506,12 @@ async function stopVideo() {
   try { mr.stop(); } catch { /* 已經停了 */ }
   await Promise.race([done, new Promise((r) => setTimeout(r, 4000))]);
   await c.queue;
-  const part = { ms: Date.now() - c.startAt, bytes: c.bytes, start: c.startAt, land: c.land, mime: c.mime, thumb, uri: "", blob: null, blobUrl: "" };
-  if (c.shell) {
+  const part = { ms: Date.now() - c.startAt, bytes: c.bytes, start: c.startAt, land: c.land, mime: c.mime, thumb, uri: "", blob: null, blobUrl: "", wait: null };
+  if (c.shell?.videoFinish) {
+    // 新外殼：在背景把影片整理好（不然相簿會以為只有前幾秒）再放進相簿，好了才拿到網址；
+    // 這段時間可以接著錄下一段
+    part.wait = finishVideo(c.shell, c.bytes > 0).then((u) => { part.uri = u; });
+  } else if (c.shell) {
     try { part.uri = String(c.shell.videoEnd(c.bytes > 0) || ""); } catch { part.uri = ""; }
   } else if (c.chunks.length) {
     part.blob = new Blob(c.chunks, { type: c.mime.split(";")[0] });
@@ -516,8 +520,24 @@ async function stopVideo() {
   c.chunks = [];
   c.mic?.getTracks().forEach((t) => t.stop());
   c.mic = null;
-  if (part.uri || part.blobUrl) c.parts.push(part);
+  if (part.uri || part.blobUrl || part.wait) c.parts.push(part);
   return part;
+}
+
+// 外殼整理好影片會叫 window.caridVideoSaved(id, 網址)
+const waiting = new Map();
+let waitSeq = 0;
+window.caridVideoSaved = (id, uri) => {
+  const res = waiting.get(id);
+  waiting.delete(id);
+  res?.(String(uri || ""));
+};
+function finishVideo(shell, keep) {
+  const id = "v" + (++waitSeq);
+  return new Promise((res) => {
+    waiting.set(id, res);
+    try { shell.videoFinish(keep, id); } catch { waiting.delete(id); res(""); }
+  });
 }
 
 /* ================= 轉手機：直的變橫的（或反過來） =================
@@ -569,6 +589,15 @@ async function stopAll({ reason } = {}) {
     tripNote = reason === "full" ? "手機空間不夠，影片先停了，已經錄的有存。行車紀錄還在繼續記。" : "螢幕關掉了，影片先存起來。行車紀錄還在繼續記。";
   }
   stopCamera(c);
+  const pending = c.parts.filter((p) => p.wait);
+  if (pending.length) {
+    showMsg("影片存進相簿中…（影片越長要越久）", []);
+    await Promise.all(pending.map((p) => p.wait));
+    el$(c, ".tcam-msg").hidden = true;
+  }
+  c.parts = c.parts.filter((p) => p.uri || p.blobUrl);
+  if (c.shell && !c.shell.videoFinish && c.parts.length) tripNote += " 小提醒：更新 App 之後，存到相簿的影片長度才會對（現在的版本相簿可能只看得到前幾秒）。";
+  if (cam !== c) return;
   showSaved(c, tripNote);
 }
 
