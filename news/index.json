@@ -2,6 +2,28 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-05-new",
+   "date": "2026-12-05",
+   "kind": "new",
+   "title": "新款 Subaru Crosstrek tb 預告登場",
+   "lede": "日本預告推出新款 Subaru Crosstrek tb，除了 1.8L 渦輪回歸，車寬也加寬 20mm。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "喜歡日系休旅的朋友可以留意了，日本市場近期釋出新款 Subaru Crosstrek tb 的預告消息。這次改款最吸引人的地方，在於許多車迷期盼的 1.8L 渦輪增壓動力總算正式回歸，讓整體動力規格更有看頭。",
+      "除了渦輪引擎重新歸隊，原廠也針對車身尺碼做了調整，新款車型的車寬比起以往加寬了 20mm。透過外觀車體寬度的擴展，不僅讓整體視覺感受更加厚實穩重，也讓人相當期待它後續在市場上的實際表現。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "UDN",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43Rzd0alhBMFUwbWF6M2taTnRQYkNOWGtMZ18wejVxXzY4bmtCZENiQ3lkODYtXzJDbUZLeFJaRFVVWW9vLUpCeFdEb3ZWMm1oTmY3N3lMUE1ZUdIBX0FVX3lxTE5xNUxISjQtdExKWTdFTGk0aHJUVEYxTUp1SzEwYURwOUNqS29OV2FLMVgtSlVSQnRxbW9URWhwaHRoejRzSktVZTE1RDU5c1ZOSHZvRXF2SXpZTjVkRzlz?oc=5"
+    }
+   ]
+  },
+  {
    "id": "2026-11-29-how",
    "date": "2026-11-29",
    "kind": "how",
@@ -1203,5 +1225,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-11-29T03:03:13.442Z"
+ "updated": "2026-12-05T03:38:18.882Z"
 }
