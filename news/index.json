@@ -2,6 +2,47 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-06-how",
+   "date": "2026-12-06",
+   "kind": "how",
+   "title": "四行程引擎：活塞跑四趟怎麼讓車子前進",
+   "lede": "它是最常見的內燃機，透過活塞在汽缸內完成四個行程轉動曲軸，將燃料轉化為車輛前進的動力。",
+   "sections": [
+    {
+     "h": "前兩個動作：吸氣與壓縮",
+     "p": [
+      "四行程引擎運作時，活塞會在汽缸裡來回跑四趟，帶動曲軸旋轉兩圈。第一步是進氣衝程，活塞從頂點往下降產生負壓，進氣閥開啟，把空氣和燃料的混合氣吸進汽缸裡。",
+      "第二步是壓縮衝程，這時進氣閥和排氣閥都會緊緊關閉，活塞從汽缸底部往上升，強力壓縮這團混合氣。這個預先壓縮的步驟是運作核心，能大幅提高後續燃燒做功的效率。"
+     ]
+    },
+    {
+     "h": "後兩個動作：爆發與排氣",
+     "p": [
+      "緊接著是燃燒衝程，當活塞來到頂點，汽油引擎會由火星塞點火，柴油引擎則靠高壓縮產生的高熱自燃。油氣燃燒膨脹的力量會強力將活塞往下推，產生實質的機械功來轉動曲軸，這也是整個循環中唯一真正出力推動車輛的行程。",
+      "最後則是排氣衝程，排氣閥打開，活塞再次往上移動，把燃燒完的廢氣排出汽缸外，結束這輪循環並準備開始下一次進氣。"
+     ]
+    },
+    {
+     "h": "延伸的引擎設計與特性",
+     "p": [
+      "相較於早期未壓縮混合氣、效率僅約百分之十二的引擎，加入壓縮設計的奧托循環引擎效率能達到接近三成。此外，後續發展出的 Atkinson 循環引擎，透過讓動力行程長於壓縮行程來提高熱效率，雖然犧牲了動力密度，但如今已被應用在某些現代油電車上。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Four-stroke engine",
+     "url": "https://en.wikipedia.org/wiki/Four-stroke_engine"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%9B%9B%E5%86%B2%E7%A8%8B%E5%BE%AA%E7%8E%AF"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/4StrokeEngine_Ortho_3D_Small.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "Zephyris／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
    "id": "2026-12-05-new",
    "date": "2026-12-05",
    "kind": "new",
@@ -1225,5 +1266,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-05T03:38:18.882Z"
+ "updated": "2026-12-06T03:13:28.494Z"
 }
