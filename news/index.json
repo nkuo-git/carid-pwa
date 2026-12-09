@@ -2,6 +2,59 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-09-lux",
+   "date": "2026-12-09",
+   "kind": "lux",
+   "title": "Mercedes-AMG One",
+   "lede": "這是一台將一級方程式賽車技術直接搬到一般道路上的限量油電跑車，擁有極致的賽道性能與獨特的身份象徵。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Mercedes-AMG One 是一台搭載源自F1賽車技術的限量高性能雙動力油電跑車。它採用了與 Mercedes-AMG F1 W06 賽車相同架構的 1.6 升 V6 渦輪增壓引擎，搭配四具電動馬達，能爆發出高達 1,063 PS 的總馬力，極速可達每小時 352 公里。這台車的開發過程獲得了F1世界冠軍車手路易斯·漢米爾頓的參與，量產版本更在紐柏林北環賽道創下最速合法量產車的紀錄。",
+      "全球限量生產 275 台的 AMG One 售價為每台 272 萬美元，且在發表前就已全部售罄。為了維持車輛的稀有與獨特性，即使訂單超過預期產量的四倍，廠方仍拒絕增加產量。所有的車輛皆由 Mercedes-AMG 純手工打造，首輛車已於 2023 年 1 月交付給車主。車主在行駛 50,000 公里後，也必須將車輛送回進行引擎翻新。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "這台車的外觀設計主要為了追求極佳的空氣力學表現。車頭配備可調式前分流器主動翼片與專為前輪拱開發的可動板條，車頂設有進氣口，車身後半部則有一道大型空氣力學鰭片。車尾搭載具有 DRS 系統的雙節式可延伸尾翼，並採用與 F1 賽車風格相似的中置排氣尾管，搭配具備 NACA 碳纖維開孔的專屬 10 幅鍛造鋁合金輪圈與中鎖式輪圈螺母。"
+     ]
+    }
+   ],
+   "make": "Mercedes-AMG",
+   "specs": [
+    [
+     "引擎與馬達",
+     "1.6升V6渦輪增壓引擎加四具電動馬達"
+    ],
+    [
+     "總馬力",
+     "1,063 PS (1,049 hp)"
+    ],
+    [
+     "極速",
+     "352 km/h"
+    ],
+    [
+     "0-100 km/h加速",
+     "2.9 秒"
+    ],
+    [
+     "產量",
+     "全球限量 275 台"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Mercedes-AMG One",
+     "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg/1280px-Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Andrew Basterfield／CC BY-SA 2.0，Wikimedia Commons"
+  },
+  {
    "id": "2026-12-06-how",
    "date": "2026-12-06",
    "kind": "how",
@@ -1266,5 +1319,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-06T03:13:28.494Z"
+ "updated": "2026-12-09T06:44:39.496Z"
 }
