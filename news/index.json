@@ -2,6 +2,28 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-12-new",
+   "date": "2026-12-12",
+   "kind": "new",
+   "title": "Qashqai預售價出爐 125.9萬起",
+   "lede": "Nissan Qashqai展開預接單，預接單價125.9萬元起，預計12月底正式開賣。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "台灣休旅車市場又有新選擇，Nissan全新休旅Qashqai正式釋出預接單價，新車開出125.9萬元起的價格展開接單。對於關注這款新車的台灣消費者來說，終於有明確的價格資訊可以參考。",
+      "依照目前公布的規劃，Nissan Qashqai預計將在12月底正式開賣。如果大家近期正好在物色休旅車款，不妨持續留意月底正式上市的消息。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "地球黃金線",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41Z0tMcExNRGZhMFY5TktRTk9wY1NKdmdQRU5acDlURmhGc1hjZ29ONm9IVzEyRGI1UUc5NTkwaUNwODh6eVFtZWZ4MklwUF9DUFE?oc=5"
+    }
+   ]
+  },
+  {
    "id": "2026-12-09-lux",
    "date": "2026-12-09",
    "kind": "lux",
@@ -1319,5 +1341,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-09T06:44:39.496Z"
+ "updated": "2026-12-12T11:50:35.195Z"
 }
