@@ -2,6 +2,28 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-19-new",
+   "date": "2026-12-19",
+   "kind": "new",
+   "title": "第14代Skyline發表 裕隆日產積極評估中",
+   "lede": "Nissan正式發表第14代Skyline，配備3.0升V6雙渦輪，裕隆日產積極評估引進。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "Nissan 正式發表了全新第 14 代 Skyline。新車最受矚目的焦點在於動力系統，搭載了 3.0 升 V6 雙渦輪增壓引擎，原廠也同步提供 9 速自排以及滿足純粹操駕樂趣的 6 速手排兩種變速箱設定。",
+      "至於台灣市場方面，總代理裕隆日產已經表示正在積極評估引進中。這代表喜愛這款經典性能房車的台灣車友，未來將很有機會在國內市場迎來全新世代的 Skyline。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "U-CAR新聞",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pODBIUDQtem5lY05Yb0hUWV8wNFBNQzl3aHV6MVJGRnZBMko1V0JpMUV2Q05BZVFGR2lJVEczc2hPZlk1MmRQREFSX1AtdEIwMy1OTDBGSQ?oc=5"
+    }
+   ]
+  },
+  {
    "id": "2026-12-13-how",
    "date": "2026-12-13",
    "kind": "how",
@@ -1381,5 +1403,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-13T09:39:04.679Z"
+ "updated": "2026-12-19T01:16:08.335Z"
 }
