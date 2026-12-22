@@ -1,6 +1,150 @@
 {
  "used": [
   {
+   "kind": "how",
+   "k": "Disc brake",
+   "t": "碟煞：像夾子夾轉盤一樣把車停下來",
+   "d": "2026-12-20"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pODBIUDQtem5lY05Yb0hUWV8wNFBNQzl3aHV6MVJGRnZBMko1V0JpMUV2Q05BZVFGR2lJVEczc2hPZlk1MmRQREFSX1AtdEIwMy1OTDBGSQ?oc=5",
+   "t": "第14代Skyline發表 裕隆日產積極評估中",
+   "d": "2026-12-19"
+  },
+  {
+   "kind": "how",
+   "k": "Wankel engine",
+   "t": "汪克爾引擎：不用活塞上下跑，靠三角形旋轉發力",
+   "d": "2026-12-13"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41Z0tMcExNRGZhMFY5TktRTk9wY1NKdmdQRU5acDlURmhGc1hjZ29ONm9IVzEyRGI1UUc5NTkwaUNwODh6eVFtZWZ4MklwUF9DUFE?oc=5",
+   "t": "Qashqai預售價出爐 125.9萬起",
+   "d": "2026-12-12"
+  },
+  {
+   "kind": "lux",
+   "k": "Mercedes-AMG One",
+   "t": "Mercedes-AMG One",
+   "d": "2026-12-09"
+  },
+  {
+   "kind": "how",
+   "k": "Four-stroke engine",
+   "t": "四行程引擎：活塞跑四趟怎麼讓車子前進",
+   "d": "2026-12-06"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43Rzd0alhBMFUwbWF6M2taTnRQYkNOWGtMZ18wejVxXzY4bmtCZENiQ3lkODYtXzJDbUZLeFJaRFVVWW9vLUpCeFdEb3ZWMm1oTmY3N3lMUE1ZUdIBX0FVX3lxTE5xNUxISjQtdExKWTdFTGk0aHJUVEYxTUp1SzEwYURwOUNqS29OV2FLMVgtSlVSQnRxbW9URWhwaHRoejRzSktVZTE1RDU5c1ZOSHZvRXF2SXpZTjVkRzlz?oc=5",
+   "t": "新款 Subaru Crosstrek tb 預告登場",
+   "d": "2026-12-05"
+  },
+  {
+   "kind": "how",
+   "k": "Electronic stability control",
+   "t": "ESC 電子車身動態穩定系統：救命的防滑神隊友",
+   "d": "2026-11-29"
+  },
+  {
+   "kind": "new",
+   "k": "https://www.motor1.com/news/816967/toyota-innova-hycross-flex-hybrid/",
+   "t": "Toyota全新Innova Hycross發表",
+   "d": "2026-11-28"
+  },
+  {
+   "kind": "lux",
+   "k": "Lexus LFA",
+   "t": "LFA",
+   "d": "2026-11-25"
+  },
+  {
+   "kind": "how",
+   "k": "Variable valve timing",
+   "t": "可變氣門正時：如何讓引擎呼吸更靈活",
+   "d": "2026-11-22"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LRnczQXJxM2VGaGRVeFFicEl4QzdHaFROc196eHpIMlpObm11Xzh5Wi1TelBjRzFHTUhlMi1PSGV6MFVUVHlHMjJva082R2hRd3c?oc=5",
+   "t": "Mercedes-Benz全新GLB與GLC electric登台",
+   "d": "2026-11-21"
+  },
+  {
+   "kind": "lux",
+   "k": "Aston Martin Valkyrie",
+   "t": "Valkyrie",
+   "d": "2026-11-18"
+  },
+  {
+   "kind": "how",
+   "k": "Supercharger",
+   "t": "機械增壓：引擎怎麼大口深呼吸",
+   "d": "2026-11-15"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDd2pDcHU4aThHMlFiX3JST2hhcmI0V19zeE53eGNYblRHOUc0UzNmODhqblZGUlE4WVZ0RDZtbmpLR3R5eDRnakNjcFBoLXQ0RGtWZGNqRTVmUdIBX0FVX3lxTFBoUXhSTTRNS1FaUXI4cHpzaWZQLTlsN2hFam9WSW5kRlprUkNBcG5FMV9VaHdRU2xlYjFyRGlqWkpBX2l5d0JJMmI2eG5tYzNVYVJIWmZkbE9ETkpSWWw4?oc=5",
+   "t": "Bentley Flying Spur在台發表",
+   "d": "2026-11-14"
+  },
+  {
+   "kind": "lux",
+   "k": "Koenigsegg Jesko",
+   "t": "Jesko",
+   "d": "2026-11-11"
+  },
+  {
+   "kind": "how",
+   "k": "Hybrid electric vehicle",
+   "t": "油電車的原理：引擎跟馬達怎麼聯手省油？",
+   "d": "2026-11-08"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15LURQVDc2V2wwQXZNMjNKQWhDWGhaRGNNWmZCeUN5THB0a04yUG1hbXdMaTkzVklNMy1rMTJSYWpzcmhsNFozQVhwelZabDExRzFR?oc=5",
+   "t": "Yamaha RW700 發表",
+   "d": "2026-11-07"
+  },
+  {
+   "kind": "lux",
+   "k": "Pagani Zonda",
+   "t": "Pagani Zonda",
+   "d": "2026-11-04"
+  },
+  {
+   "kind": "how",
+   "k": "Continuously variable transmission",
+   "t": "無段變速箱：沒有固定檔位怎麼換檔",
+   "d": "2026-11-01"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWHJiM0pCVlNtejF1NFRNemJxM3h2eXhKVDZiM3dKbF9CMzJKTV9xZUxDOWxvRWMtdVlRSlJuTm5aUHJpeTNqeVdpeTAwVFZtNjUwcWtJOGhraUJONmptdzBaMlhNcXNGMy04bjV1SVUwVWFvU2RZRTgxbDFNNjFWUnhhY0VfMzlwODZEZ09MLUJFSVNnNHpoNU9BbHdINDd4OVdNRThaQlhQWnRQS3lBNGJhc1VMampKOEkzUEc5NFRfcHhhYl9IODN0amVmdzNkenRtSnlwazNGcVI1WGNlcGN3ZG12OHNvTS1seFFsV0l5dk5FWDkya2V2bW94TlFudFZJb2ZGSlpTQzhMVlZBa1BWOW5ILVNrSUMyU3I1UXZyQ21EeEIyZmdtd0VGeUhuSHc3ai1EUHdFNDJNQVdwZlJzSjh6d3RYejM5b3Y0TmtIV2xxMHRoVHJNUkhQYWFvTFhTLTdwdmdhajFnSWhpOWdmbXVRNFhjUC1kMTFvSkhSMWVCUTlscWppUUdXV0NGNVFlQXVhU1poSzd5SEJReW5aRC1hZXNtcFBXb19B?oc=5",
+   "t": "Toyota Crown Sport 台灣首發",
+   "d": "2026-10-31"
+  },
+  {
+   "kind": "lux",
+   "k": "Bugatti Veyron",
+   "t": "Veyron",
+   "d": "2026-10-28"
+  },
+  {
+   "kind": "how",
+   "k": "Regenerative braking",
+   "t": "再生制軔：煞車時怎麼把動能變回電？",
+   "d": "2026-10-25"
+  },
+  {
+   "kind": "new",
+   "k": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52SzNxNTJiUWxCNTB4NHJTV3FqRWJHdWVYOWlzYjR1cFNFQjlzbG1pX0J1MkNnTUVKUWdFNTRfZENMTEZvNEs2SzdOWjhRX2g0bkFFY1RzNA?oc=5",
+   "t": "Porsche Cayenne Electric 台灣上市 398萬起",
+   "d": "2026-10-24"
+  },
+  {
    "kind": "lux",
    "k": "Porsche 918 Spyder",
    "t": "918 Spyder",

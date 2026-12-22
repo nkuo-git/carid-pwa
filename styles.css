@@ -1533,3 +1533,734 @@ button.linkish:hover:not(:disabled) { background: transparent; text-decoration: 
 .pinbtn[aria-pressed="true"]:hover:not(:disabled) { background: var(--accent); border-color: var(--accent); }
 .ntab:hover:not(:disabled) { background: transparent; }
 .ntab[aria-selected="true"]:hover:not(:disabled) { background: var(--accent); }
+
+/* ---------- 行車紀錄（trip.js） ---------- */
+
+/* 底部分頁三格：汽車／行車紀錄／麥塊 */
+.tabbar { padding-inline: 16px; }
+.tabbar .dot.rec { background: #FF4D3D; }
+body[data-view="trip"] .segbar { display: none !important; }
+body[data-view="tripitem"] .main-only,
+body[data-view="tripitem"] .tabbar { display: none !important; }
+
+/* 腳踏車／開車／跑步 */
+.tmodes {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  margin: 0 0 12px;
+  border-radius: 13px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.tmodes button {
+  flex: 1 1 0;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.tmodes button svg { width: 18px; height: 18px; }
+.tmodes button[aria-pressed="true"] { background: var(--line-strong); color: var(--ink); font-weight: 700; }
+.tmodes[aria-disabled="true"] button:not([aria-pressed="true"]) { opacity: .4; }
+.tmodes button:hover:not(:disabled) { background: var(--line-strong); }
+
+/* 記錄中那一條 */
+.trecbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 14px;
+  margin-bottom: 12px;
+  border-radius: 13px;
+  background: var(--danger-bg);
+  border: 1px solid color-mix(in srgb, var(--danger) 35%, transparent);
+  font-size: 14px;
+  font-weight: 700;
+}
+.trecbar.paused { background: var(--surface-2); border-color: var(--line-strong); }
+.trecbar .d, .tstatus .d { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--ink-faint); }
+.trecbar .d.rec { background: #FF4D3D; box-shadow: 0 0 0 4px rgba(255, 77, 61, .22); }
+.trecbar .gps { flex: 1; min-width: 0; font-size: 11px; font-weight: 500; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trecbar time { margin-left: auto; font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 22px; letter-spacing: .02em; }
+
+/* 速度面板 */
+.tpanel {
+  padding: 18px 16px 16px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.tstatus { display: flex; align-items: center; gap: 7px; margin: 0 0 6px; font-size: 12px; color: var(--ink-soft); text-align: center; }
+.tstatus .d { width: 8px; height: 8px; }
+.tgauge { width: 100%; display: flex; flex-direction: column; align-items: center; }
+.tgauge .big, .gpv .big {
+  font-family: "Barlow Condensed", "Noto Sans TC", sans-serif;
+  font-size: 128px;
+  font-weight: 700;
+  line-height: .95;
+  letter-spacing: -.01em;
+  margin-top: 6px;
+}
+.tgauge .big.on, .gpv .big.on { color: var(--accent); }
+.tgauge .unit, .gpv .unit { font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 18px; font-weight: 600; color: var(--ink-soft); letter-spacing: .12em; }
+.tgauge .pace { margin-top: 8px; font-size: 13px; color: var(--ink-soft); }
+.tgauge .pace b { font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 24px; color: var(--ink); margin: 0 2px; }
+.tgauge svg, .gpv svg { display: block; max-width: 100%; height: auto; }
+
+/* 簡潔：大時速＋旁邊三格 */
+.simple { width: 100%; display: flex; align-items: center; gap: 10px; padding: 2px 0 0 0; }
+.simple .sbig { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; }
+.simple .big { font-size: 118px; margin-top: 0; letter-spacing: -.02em; }
+.simple .unit { margin-top: 4px; }
+.simple .stiles { width: 124px; flex: none; display: flex; flex-direction: column; gap: 6px; }
+.simple .stiles div { padding: 8px 12px; border-radius: 12px; background: var(--ground); border: 1px solid var(--line); min-width: 0; }
+.simple .stiles span { display: block; font-size: 11px; color: var(--ink-soft); white-space: nowrap; }
+.simple .stiles b { display: block; font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 26px; font-weight: 700; line-height: 1.05; white-space: nowrap; }
+.simple .stiles b small { font-size: 13px; color: var(--ink-soft); margin-left: 3px; font-weight: 600; }
+.tgsel button { font-size: 12px; }
+
+/* 圓錶 */
+.dial .face { fill: var(--ground); stroke: var(--line-mid); stroke-width: 2; }
+.dial .redarc { fill: none; stroke: var(--accent); stroke-width: 6; opacity: .35; }
+.dial .tick { fill: none; stroke: var(--ink-mid); stroke-width: 2; }
+.dial .tick.hot { stroke: var(--accent); stroke-width: 2.5; }
+.dial .lab text { fill: var(--ink-mid); font-family: "Barlow Condensed", sans-serif; font-size: 17px; font-weight: 600; text-anchor: middle; }
+.dial .lab text.hot { fill: var(--accent); }
+.dial .maxmark { stroke: var(--ink); stroke-width: 2; opacity: .55; }
+.dial .needle { stroke: var(--ink-faint); stroke-width: 5; stroke-linecap: round; transition: all .5s linear; }
+.dial .needle.on { stroke: var(--accent); }
+.dial .hub { fill: var(--line-mid); stroke: var(--accent); stroke-width: 3; }
+.dial .num { fill: var(--ink); font-family: "Barlow Condensed", sans-serif; font-size: 46px; font-weight: 700; text-anchor: middle; }
+.dial .unit, .arcg .unit { fill: var(--ink-soft); font-family: "Barlow Condensed", sans-serif; font-size: 13px; font-weight: 600; text-anchor: middle; letter-spacing: 2px; }
+
+/* 弧形 */
+.arcg .tick { stroke: var(--line-strong); stroke-width: 2; stroke-linecap: round; }
+.arcg .track { fill: none; stroke: var(--line); stroke-width: 20; stroke-linecap: round; }
+.arcg .fill { fill: none; stroke: var(--ink-faint); stroke-width: 20; stroke-linecap: round; }
+.arcg .fill.on { stroke: var(--accent); }
+.arcg .maxmark { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.arcg .lab { fill: var(--ink-faint); font-family: "Barlow Condensed", sans-serif; font-size: 15px; font-weight: 600; text-anchor: middle; }
+.arcg .num { fill: var(--ink); font-family: "Barlow Condensed", sans-serif; font-size: 120px; font-weight: 700; text-anchor: middle; }
+.arcg .unit { font-size: 16px; letter-spacing: 3px; }
+.arcg .cap { fill: var(--ink-soft); font-size: 13px; text-anchor: middle; }
+
+/* 賽車 */
+.race { width: 100%; padding: 12px 12px 10px; border-radius: 16px; background: var(--ground); border: 1px solid var(--line-mid); }
+.race .lights { display: flex; gap: 3px; }
+.race .lights i { flex: 1 1 0; height: 22px; border-radius: 3px; background: var(--surface-2); opacity: .6; }
+.race .lights i.g.lit { background: #6FCF8E; opacity: 1; }
+.race .lights i.y.lit { background: #E0B341; opacity: 1; }
+.race .lights i.o.lit { background: var(--accent); opacity: 1; }
+.race .lights i.r.lit { background: #FF4D3D; opacity: 1; }
+.race .scale { display: flex; justify-content: space-between; margin-top: 4px; font-family: "Barlow Condensed", sans-serif; font-style: italic; font-size: 12px; font-weight: 600; color: var(--ink-faint); }
+.race .scale span { flex: 1 1 0; }
+.race .rbig { display: flex; align-items: flex-end; justify-content: center; gap: 8px; margin: 6px 0 10px; }
+.race .rnum { font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-style: italic; font-size: 150px; font-weight: 800; line-height: .82; letter-spacing: -.02em; }
+.race.on .rnum { color: var(--ink); }
+.race .rside { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding-bottom: 6px; min-width: 56px; }
+.race .runit { font-family: "Barlow Condensed", sans-serif; font-style: italic; font-size: 20px; font-weight: 700; color: var(--accent); letter-spacing: .08em; }
+.race .rdiff { height: 24px; padding: 0 8px; border-radius: 6px; background: var(--ok-bg); color: var(--glow); font-family: "Barlow Condensed", sans-serif; font-style: italic; font-size: 16px; font-weight: 700; display: inline-flex; align-items: center; }
+.race .rdiff.dn { background: var(--danger-bg); color: var(--danger); }
+.race .rcap { font-size: 11px; color: var(--ink-faint); margin-top: -4px; }
+.race .rtiles { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.race .rtiles div { padding: 8px 12px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line); }
+.race .rtiles .k { display: block; font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: .1em; }
+.race .rtiles b { display: block; font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-style: italic; font-size: 30px; font-weight: 700; line-height: 1.05; }
+.race .rtiles small { font-size: 14px; color: var(--ink-soft); margin-left: 4px; font-weight: 500; }
+
+/* 面板切換、開始／暫停／結束 */
+.tgsel {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 12px 0 14px;
+  margin-top: 14px;
+  border-radius: 12px;
+  background: var(--ground);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+}
+.tgsel .k { color: var(--ink-soft); }
+.tgsel b { font-weight: 700; }
+.tgsel svg { width: 18px; height: 18px; margin-left: auto; color: var(--ink-soft); flex: none; }
+/* 選面板：從下面跳出來，每個附小預覽 */
+.tgpick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tgpick button { display: flex; flex-direction: column; align-items: center; gap: 4px; height: auto; padding: 6px 4px 8px; border-radius: 12px; background: var(--ground); border: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; font-weight: 500; }
+.tgpick button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); color: var(--ink); font-weight: 700; }
+.gprev { position: relative; display: block; width: 100%; height: 96px; overflow: hidden; pointer-events: none; }
+.gprev .gpv { position: absolute; left: 50%; top: 0; width: 320px; height: 320px; margin-left: -160px; transform: scale(.3); transform-origin: top center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.gprev .gpv[data-kind="dial"] svg, .gprev .gpv[data-kind="arc"] svg, .gprev .gx { width: 100%; height: 100%; }
+.gprev .gpv .pace { display: none; }
+button.tstart { width: 100%; margin-top: 16px; height: 56px; border-radius: 16px; font-size: 17px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+button.tstart svg { width: 18px; height: 18px; }
+.tstats { margin-top: 12px; }
+.tstats .stat b { font-size: 28px; }
+.tstats .stat b small { font-size: 15px; color: var(--ink-soft); margin-left: 3px; font-weight: 600; }
+.tbtns { display: flex; gap: 10px; margin-top: 14px; }
+.tbtns:empty, .tbtns:not(:has(button:not([hidden]))) { display: none; }
+.tbtns button { flex: 1 1 0; height: 54px; border-radius: 16px; font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.tbtns button.primary { flex: 1.4 1 0; }
+.tbtns button.tfocus { flex: none; width: 54px; padding: 0; color: var(--ink-soft); }
+.tbtns button.tfocus svg { width: 22px; height: 22px; }
+.tbtns button.tfocus[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); background: var(--accent-wash); }
+.tbtns button svg { width: 16px; height: 16px; }
+.tnote { margin: 12px 4px 0; font-size: 12px; color: var(--ink-soft); line-height: 1.7; text-align: center; }
+.tnote button.small { margin-left: 6px; height: 28px; vertical-align: middle; }
+
+/* 地圖 */
+.tmap { position: relative; margin-top: 12px; height: 200px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--surface-2); }
+.tmap.tall { height: 260px; margin-top: 14px; }
+.tmap canvas { display: block; width: 100%; height: 100%; }
+.tmap .osm { position: absolute; right: 8px; bottom: 6px; font-size: 10px; color: var(--ink-faint); }
+.tmap .legend { position: absolute; left: 10px; bottom: 8px; display: flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 8px; background: var(--bar); font-size: 11px; color: var(--ink-mid); }
+.tmap .legend i { width: 64px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #4C9AFF, #E0B341, var(--accent)); }
+
+/* 速度曲線 */
+.tchart { margin-top: 12px; padding: 12px 0 8px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.tchart header { display: flex; justify-content: space-between; padding: 0 14px 6px; font-size: 12px; color: var(--ink-soft); }
+.tchart header b { font-size: 13px; color: var(--ink); }
+.tchart svg { display: block; width: 100%; height: auto; touch-action: pan-y; user-select: none; }
+#tripChart svg { aspect-ratio: 358 / 100; }
+#tiChart svg { aspect-ratio: 358 / 190; cursor: crosshair; }
+.tchart .grid { stroke: var(--line); stroke-width: 1; }
+.tchart .ylab text { fill: var(--ink-faint); font-family: "Barlow Condensed", sans-serif; font-size: 11px; text-anchor: end; }
+.tchart .xlab text { fill: var(--ink-faint); font-size: 11px; }
+.tchart .area { fill: var(--accent); opacity: .16; }
+.tchart .line { fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linejoin: round; }
+.tchart .maxpt, .tchart .endpt { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.tchart .scrub path { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 3 3; opacity: .6; }
+.tchart .scrub circle { fill: var(--ink); stroke: var(--accent); stroke-width: 2.5; }
+.tchart .scrub rect { fill: var(--ground); }
+.tchart .scrub text { fill: var(--accent); font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 12px; font-weight: 700; }
+.tchart .hint { margin: 4px 14px 0; font-size: 12px; color: var(--ink-soft); line-height: 1.6; min-height: 1.6em; }
+
+/* 登入那塊（沿用紀錄頁的 .acct-card／.acct-line／.acct-status）、每趟右邊的雲 */
+.tacct { display: flex; flex-direction: column; margin-top: 16px; }
+.tacct:not(:has(> :not([hidden]))) { display: none; }
+.tacct .acct-card { margin: 0; }
+.tacct .acct-line { margin: 0; }
+.tacct .acct-line + .acct-status { margin-top: 10px; }
+.tcloud { flex: none; display: flex; color: var(--ink-faint); margin-right: -2px; }
+.tcloud svg { width: 18px; height: 18px; }
+.tcloud.ok { color: var(--glow); }
+
+/* 之前的紀錄 */
+.tlisthead { display: flex; justify-content: space-between; align-items: baseline; margin: 22px 0 6px; font-size: 12px; }
+.tlisthead span:first-child { font-weight: 700; color: var(--ink-soft); letter-spacing: .08em; }
+.tlisthead span:last-child { color: var(--ink-faint); }
+.tthumb { display: flex; align-items: center; justify-content: center; }
+.tthumb svg { width: 44px; height: 44px; }
+.tthumb path { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.tline1 { display: flex; align-items: baseline; gap: 8px; }
+.tmode { font-size: 12px; font-weight: 700; color: var(--accent); }
+.tdist { font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 22px; font-weight: 700; line-height: 1.05; }
+.tsub { font-size: 12px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* 一筆紀錄 */
+.tihead { padding: 16px 0 0; }
+.tihead h2 { margin: 2px 0 0; font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 26px; font-weight: 700; line-height: 1.2; }
+.screen.detail .card { margin-top: 14px; }
+table.spec td b.n { font-family: "Barlow Condensed", "Noto Sans TC", sans-serif; font-size: 19px; font-weight: 700; }
+table.spec td .tsmall { font-size: 12px; color: var(--ink-soft); margin-left: 8px; }
+
+/* 結束這趟？存起來／捨棄／繼續記（從下面滑上來那張） */
+.tend .stats { margin: 0; }
+.tend .stat b { font-size: 24px; }
+.tend .stat b small { font-size: 14px; color: var(--ink-soft); margin-left: 3px; font-weight: 600; }
+.tend .btnrow { margin: 0; }
+.tend .btnrow button { height: 52px; font-size: 16px; font-weight: 700; }
+.tendnote { margin: -8px 0 0; text-align: center; font-size: 13px; color: var(--danger); }
+.tendmore { height: 40px; margin: -8px 0 0; border: 0; background: transparent; color: var(--ink-soft); font-size: 14px; }
+.tendmore:hover:not(:disabled) { background: transparent; color: var(--ink); }
+
+/* ---------- 行車紀錄：記錄中（直的）全螢幕、不能捲 ---------- */
+@media (orientation: portrait), (min-height: 601px) {
+  body.triplive[data-view="trip"] { height: 100vh; height: 100dvh; overflow: hidden; overscroll-behavior: none; }
+  body.triplive[data-view="trip"] .app { height: 100%; min-height: 0; }
+  body.triplive[data-view="trip"] .appbar,
+  body.triplive[data-view="trip"] .dock,
+  body.triplive[data-view="trip"] .tmodes,
+  body.triplive[data-view="trip"] .tacct,
+  body.triplive[data-view="trip"] .tlisthead,
+  body.triplive[data-view="trip"] #tripList,
+  body.triplive[data-view="trip"] #tripEmpty { display: none !important; }
+  body.triplive[data-view="trip"] #screenTrip {
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+  body.triplive[data-view="trip"] .trecbar { flex: none; margin-bottom: 10px; }
+  body.triplive[data-view="trip"] .tpanel { flex: none; padding: 12px 16px; }
+  /* 錶的高度跟著螢幕走，矮的手機也塞得下 */
+  body.triplive[data-view="trip"] .tgauge[data-shape="svg"],
+  body.triplive[data-view="trip"] .tgauge[data-kind="arc"] { position: relative; width: 100%; height: min(280px, 34vh); }
+  body.triplive[data-view="trip"] .tgauge[data-shape="svg"] svg,
+  body.triplive[data-view="trip"] .tgauge[data-kind="arc"] svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  body.triplive[data-view="trip"] .tgauge .big { font-size: min(128px, 15vh); }
+  body.triplive[data-view="trip"] .simple .big { font-size: min(118px, 14vh); }
+  body.triplive[data-view="trip"] .race .rnum { font-size: min(150px, 16vh); }
+  body.triplive[data-view="trip"] .tgsel { margin-top: 10px; }
+  body.triplive[data-view="trip"] .tstats { flex: none; margin: 10px 0 0; }
+  body.triplive[data-view="trip"] .tmap { flex: 1 1 0; min-height: 70px; height: auto; margin-top: 10px; }
+  body.triplive[data-view="trip"] .tmap canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  body.triplive[data-view="trip"] .tchart { flex: none; margin-top: 10px; padding: 8px 0 6px; }
+  body.triplive[data-view="trip"] #tripChart { position: relative; height: 64px; }
+  body.triplive[data-view="trip"] #tripChart svg { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+  body.triplive[data-view="trip"] .tbtns { flex: none; margin-top: 10px; }
+  body.triplive[data-view="trip"] .tbtns button { height: 50px; }
+  body.triplive[data-view="trip"] .tnote { flex: none; margin: 8px 4px 0; }
+}
+/* 只看時速（地圖、曲線藏起來）：面板撐滿剩下的高度，時速放到最大 */
+@media (orientation: portrait), (min-height: 601px) {
+  body.tripfocus[data-view="trip"] .tpanel { flex: 1 1 0; min-height: 0; }
+  body.tripfocus[data-view="trip"] .tgauge { flex: 1 1 0; min-height: 0; justify-content: center; }
+  body.tripfocus[data-view="trip"] .tgauge[data-shape="svg"],
+  body.tripfocus[data-view="trip"] .tgauge[data-kind="arc"] { height: auto; }
+  body.tripfocus[data-view="trip"] .tgauge .big { font-size: min(200px, 28vh, 50vw); }
+  body.tripfocus[data-view="trip"] .tgauge .unit { font-size: 22px; }
+  body.tripfocus[data-view="trip"] .simple .big { font-size: min(180px, 24vh, 36vw); }
+  body.tripfocus[data-view="trip"] .simple .stiles { width: 132px; }
+  body.tripfocus[data-view="trip"] .race .rnum { font-size: min(200px, 26vh, 42vw); }
+}
+/* 矮一點的手機（直的）：錶縮一點、賽車面板的四格不重複（下面那排有）；更矮的連曲線也先收起來 */
+@media (orientation: portrait) and (max-height: 860px), (min-height: 601px) and (max-height: 860px) {
+  body.triplive:not(.tripfocus)[data-view="trip"] .race .rtiles { display: none; }
+  body.triplive[data-view="trip"] #screenTrip:has(.tgauge[data-kind="race"]) .tchart { display: none; }
+  body.triplive:not(.tripfocus)[data-view="trip"] .tgauge[data-shape="svg"],
+  body.triplive:not(.tripfocus)[data-view="trip"] .tgauge[data-kind="arc"] { height: 30vh; }
+  body.triplive:not(.tripfocus)[data-view="trip"] .race .rnum { font-size: 13vh; }
+  body.triplive[data-view="trip"] .tpanel { padding: 10px 14px; }
+}
+@media (orientation: portrait) and (max-height: 700px), (min-height: 601px) and (max-height: 700px) {
+  body.triplive[data-view="trip"] .tchart { display: none; }
+}
+
+/* ---------- 行車紀錄：手機打橫 ---------- */
+@media (orientation: landscape) and (max-height: 600px) {
+  body[data-view="trip"] .app,
+  body[data-view="tripitem"] .app { max-width: none; border: 0; box-shadow: none; }
+  /* 橫著拿時標題列（名字、版本、齒輪）先收起來，高度不夠 */
+  body[data-view="trip"] .appbar { display: none !important; }
+  /* 地圖、曲線照格子的大小，不要反過來撐大格子 */
+  #screenTrip .tmap canvas, #screenTripItem .tmap canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  /* 兩欄：左邊面板（300px），右邊其他 */
+  body[data-view="trip"] #screenTrip {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr) auto;
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    gap: 8px 12px;
+    align-content: start;
+    padding: 10px 16px 12px;
+  }
+  /* 沒在記：左邊選模式＋面板，右邊之前的紀錄 */
+  #screenTrip .tmodes { grid-column: 1; grid-row: 1; margin: 0; }
+  #screenTrip .tmodes button { height: 32px; font-size: 13px; }
+  #screenTrip .tpanel { grid-column: 1; grid-row: 2 / span 2; padding: 10px 12px; min-height: 0; overflow: hidden; }
+  #screenTrip .tlisthead { grid-column: 2 / -1; grid-row: 1; margin: 0; align-self: center; }
+  #screenTrip .tacct { grid-column: 2 / -1; grid-row: 2; margin: 0; align-self: start; }
+  #screenTrip #tripList { grid-column: 2 / -1; grid-row: 3; align-self: start; }
+  #screenTrip #tripEmpty { grid-column: 2 / -1; grid-row: 3; margin: 24px 16px; }
+  #screenTrip .tnote { grid-column: 1 / -1; grid-row: 4; margin: 0; }
+  /* 面板裡的錶縮到放得進去 */
+  #screenTrip .tstatus { margin: 0 0 4px; font-size: 10px; line-height: 1.35; }
+  /* 圓錶、弧形（SVG）：用絕對定位塞滿剩下的高度，不會反過來把面板撐高；沒在記時固定 120px */
+  #screenTrip .tgauge[data-shape="svg"], #screenTrip .tgauge[data-kind="arc"] { position: relative; flex: 1 1 0; min-height: 0; width: 100%; }
+  body:not(.triplive) #screenTrip .tgauge[data-shape="svg"], body:not(.triplive) #screenTrip .tgauge[data-kind="arc"] { flex: none; height: 100px; }
+  #screenTrip .tgauge[data-shape="svg"] svg, #screenTrip .tgauge[data-kind="arc"] svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  body:not(.triplive) #screenTrip .race .rtiles { display: none; }
+  body:not(.triplive) #screenTrip .race .rnum { font-size: 60px; }
+  #screenTrip .tgauge .big { font-size: 72px; margin-top: 0; }
+  body.triplive #screenTrip .tgauge[data-kind="simple"] { flex: 1 1 0; min-height: 0; justify-content: center; }
+  #screenTrip .simple { gap: 6px; }
+  #screenTrip .simple .big { font-size: 96px; }
+  #screenTrip .simple .stiles { width: 104px; gap: 5px; }
+  #screenTrip .simple .stiles div { padding: 5px 10px; }
+  #screenTrip .simple .stiles span { font-size: 10px; }
+  #screenTrip .simple .stiles b { font-size: 21px; }
+  body:not(.triplive) #screenTrip .simple .big { font-size: 64px; }
+  body:not(.triplive) #screenTrip .simple .stiles div { padding: 3px 10px; }
+  body:not(.triplive) #screenTrip .simple .stiles b { font-size: 18px; }
+  #screenTrip .tgauge .unit { font-size: 15px; }
+  #screenTrip .race { padding: 8px 10px 8px; }
+  #screenTrip .race .lights i { height: 14px; }
+  #screenTrip .race .scale { font-size: 11px; margin-top: 2px; }
+  #screenTrip .race .rnum { font-size: 70px; }
+  #screenTrip .race .rbig { margin: 0 0 4px; }
+  #screenTrip .race .runit { font-size: 16px; }
+  #screenTrip .race .rdiff { height: 20px; font-size: 14px; }
+  #screenTrip .race .rtiles { gap: 4px; }
+  #screenTrip .race .rtiles div { padding: 3px 8px 4px; min-width: 0; }
+  #screenTrip .race .rtiles .k { font-size: 10px; white-space: nowrap; }
+  #screenTrip .race .rtiles b { font-size: 18px; white-space: nowrap; }
+  #screenTrip .race .rtiles small { font-size: 11px; margin-left: 2px; }
+  #screenTrip .tgsel { margin-top: 6px; }
+  #screenTrip button.tstart { margin-top: 8px; height: 42px; font-size: 15px; }
+
+  /* 記錄中：藏標題列、底部分頁，整個螢幕都給它 */
+  body.triplive[data-view="trip"] .dock { display: none !important; }
+  body.triplive[data-view="trip"] .tmodes { display: none; }
+  body.triplive[data-view="trip"] #screenTrip { height: 100vh; height: 100dvh; overflow: hidden; }
+  body.triplive[data-view="trip"] .tlisthead,
+  body.triplive[data-view="trip"] .tacct,
+  body.triplive[data-view="trip"] #tripList,
+  body.triplive[data-view="trip"] #tripEmpty { display: none; }
+  #screenTrip .trecbar { grid-column: 1; grid-row: 1; margin: 0; height: 40px; padding: 0 12px; font-size: 13px; }
+  #screenTrip .trecbar time { font-size: 20px; }
+  #screenTrip .tstats { grid-column: 2 / -1; grid-row: 1; margin: 0; }
+  #screenTrip .tstats .stat { padding: 8px 12px; }
+  #screenTrip .tstats .stat b { font-size: 24px; line-height: 1; }
+  #screenTrip .tstats .stat span { margin-top: 3px; font-size: 11px; }
+  #screenTrip .tmap { grid-column: 2 / -1; grid-row: 2; margin: 0; height: auto; min-height: 0; }
+  #screenTrip .tchart { grid-column: 2; grid-row: 3; margin: 0; padding: 6px 0 4px; }
+  #screenTrip .tchart header { padding: 0 10px 2px; font-size: 11px; }
+  #tripChart { position: relative; height: 56px; }
+  #tripChart svg { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+  #screenTrip .tbtns { grid-column: 3; grid-row: 3; margin: 0; }
+  #screenTrip .tbtns button { flex: none; width: 80px; height: auto; padding: 0 6px; font-size: 14px; }
+  #screenTrip .tbtns button.primary { width: 96px; }
+
+  /* 只看時速：面板跨兩欄，三個數字直著排在右邊，按鈕在右下 */
+  body.tripfocus[data-view="trip"] #screenTrip .tpanel { grid-column: 1 / 3; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats { grid-column: 3; grid-row: 1 / span 2; flex-direction: column; align-self: stretch; min-width: 150px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats .stat { flex: none; }
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns { grid-column: 3; grid-row: 3; }
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns button { height: 48px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-shape="svg"],
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-kind="arc"] { flex: 1 1 0; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge { flex: 1 1 0; min-height: 0; justify-content: center; display: flex; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge .big { font-size: 150px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .big { font-size: 150px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .stiles { width: 130px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .stiles b { font-size: 26px; }
+  body.tripfocus[data-view="trip"] #screenTrip .race .rnum { font-size: 120px; }
+  body.tripfocus[data-view="trip"] #screenTrip .race .rtiles { grid-template-columns: repeat(4, 1fr); }
+  #screenTrip .tbtns button.tfocus { width: 48px; }
+
+  /* 一筆紀錄：地圖左邊，數據一排＋曲線右邊 */
+  body[data-view="tripitem"] #screenTripItem {
+    display: grid;
+    grid-template-columns: 380px minmax(0, 1fr);
+    grid-template-rows: auto auto auto minmax(0, 1fr);
+    gap: 8px 12px;
+    align-content: start;
+    height: 100vh;
+    height: 100dvh;
+    padding: 0 16px 10px;
+  }
+  #screenTripItem .backhead { grid-column: 1 / -1; grid-row: 1; position: static; margin: 0 -16px; padding: 4px 8px 4px 4px; }
+  #screenTripItem .tihead { grid-column: 1; grid-row: 2; padding: 0; display: flex; align-items: baseline; gap: 10px; }
+  #screenTripItem .tihead h2 { font-size: 18px; }
+  #screenTripItem .btnrow { grid-column: 2; grid-row: 2; margin: 0; justify-self: end; }
+  #screenTripItem .btnrow button { flex: none; height: 32px; padding: 0 12px; border-radius: 9px; font-size: 13px; }
+  #screenTripItem .tmap.tall { grid-column: 1; grid-row: 3 / span 2; margin: 0; height: auto; min-height: 0; }
+  #screenTripItem .card { grid-column: 2; grid-row: 3; margin: 0; }
+  #tiTable { display: grid; grid-template-columns: repeat(3, 1fr); border-radius: 12px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+  #tiTable tbody { display: contents; }
+  #tiTable tr { display: flex; flex-direction: column; padding: 6px 10px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  #tiTable tr:nth-child(3n) { border-right: 0; }
+  #tiTable th, #tiTable td { padding: 0; border: 0; width: auto; text-align: start; }
+  #tiTable th { font-size: 11px; }
+  table.spec td b.n { font-size: 16px; }
+  #tiTable td .tsmall { display: block; margin: 0; font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #screenTripItem .tchart { grid-column: 2; grid-row: 4; margin: 0; padding: 6px 0 4px; display: flex; flex-direction: column; min-height: 0; }
+  #screenTripItem .tchart header { padding: 0 12px 2px; }
+  #tiChart { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+  #tiChart svg { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+  #screenTripItem .tchart .hint { margin: 2px 12px 0; font-size: 11px; min-height: 0; }
+}
+
+/* ---------- 只看時速：錶滿版，距離／平均／最快和按鈕塞旁邊的空位 ---------- */
+body.tripfocus[data-view="trip"] #screenTrip .tpanel { background: transparent; border: 0; box-shadow: none; border-radius: 0; padding: 0; }
+body.tripfocus[data-view="trip"] #screenTrip .tgsel { display: none; }
+body.tripfocus[data-view="trip"] #screenTrip .tstats .stat { background: transparent; border: 0; box-shadow: none; border-radius: 0; padding: 4px 6px; text-align: center; }
+body.tripfocus[data-view="trip"] #screenTrip .tstats .stat span { margin-top: 4px; }
+@media (orientation: portrait), (min-height: 601px) {
+  body.tripfocus[data-view="trip"] #screenTrip { padding: 8px 12px calc(10px + env(safe-area-inset-bottom, 0px)); }
+  body.tripfocus[data-view="trip"] #screenTrip .trecbar { order: 0; margin-bottom: 0; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats { order: 1; margin: 8px 0 0; gap: 0; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats .stat + .stat { border-left: 1px solid var(--line); }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats .stat b { font-size: 30px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tpanel { order: 2; flex: 1 1 0; min-height: 0; margin: 0 -12px; justify-content: center; }
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns { order: 3; margin-top: 8px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tnote { order: 4; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge .big { font-size: min(58vw, 40vh); line-height: .86; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge .unit { font-size: 26px; margin-top: 6px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple { padding: 0 12px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .big { font-size: min(36vw, 34vh); }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .stiles { width: 30vw; }
+  body.tripfocus[data-view="trip"] #screenTrip .race { padding: 0 12px; width: 100%; }
+  body.tripfocus[data-view="trip"] #screenTrip .race .rnum { font-size: min(46vw, 26vh); }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  body.tripfocus[data-view="trip"] #screenTrip {
+    grid-template-columns: 200px minmax(0, 1fr) 200px;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    column-gap: 12px;
+  }
+  body.tripfocus[data-view="trip"] #screenTrip .trecbar { grid-column: 1; grid-row: 1; flex-wrap: wrap; height: auto; padding: 7px 12px; row-gap: 2px; }
+  body.tripfocus[data-view="trip"] #screenTrip .trecbar .t { flex: 1 0 calc(100% - 18px); }
+  body.tripfocus[data-view="trip"] #screenTrip .trecbar .gps { flex: 1 1 0; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats { grid-column: 1; grid-row: 2 / 4; flex-direction: column; justify-content: center; align-self: stretch; min-width: 0; gap: 4px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats .stat { flex: none; text-align: left; padding: 6px 12px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats .stat b { font-size: 34px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tstats .stat span { font-size: 12px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tpanel { grid-column: 2; grid-row: 1 / 4; min-height: 0; justify-content: center; }
+  body.tripfocus[data-view="trip"] #screenTrip:has(.tgauge[data-kind="simple"]) .tpanel,
+  body.tripfocus[data-view="trip"] #screenTrip:has(.tgauge[data-kind="race"]) .tpanel { grid-column: 1 / 3; grid-row: 2 / 4; }
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns { grid-column: 3; grid-row: 1 / 4; flex-direction: column; justify-content: flex-end; gap: 8px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns button,
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns button.primary,
+  body.tripfocus[data-view="trip"] #screenTrip .tbtns button.tfocus { flex: none; width: 100%; height: 56px; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge .big { font-size: min(72vh, 27vw); line-height: .86; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge .unit { font-size: 22px; margin-top: 4px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .big { font-size: min(64vh, 26vw); }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .stiles { width: 170px; }
+  body.tripfocus[data-view="trip"] #screenTrip .simple .stiles b { font-size: 30px; }
+  body.tripfocus[data-view="trip"] #screenTrip .race .rnum { font-size: min(50vh, 24vw); }
+}
+
+/* ---------- 風格面板：科幻／復古指針／80 年代數位／霓虹／真空管 ---------- */
+.gx { display: block; max-width: 100%; height: auto; }
+.gx .orb { font-family: Orbitron, "Barlow Condensed", sans-serif; }
+.gx .mono, .gx .lab { font-family: "Share Tech Mono", ui-monospace, monospace; }
+.gx .osw { font-family: Oswald, "Barlow Condensed", sans-serif; }
+.gx .serif { font-family: Georgia, "Noto Serif TC", serif; }
+.gx .bc, .gx .bcl, .gx .bci { font-family: "Barlow Condensed", sans-serif; }
+.gx .bcl { font-weight: 300; }
+.gx .bci { font-style: italic; font-weight: 800; }
+.gx .script { font-family: "Kaushan Script", cursive; }
+.gx:not(.on) .hl { opacity: .55; }
+
+/* 記錄中：整個畫面換成面板的風格（底色、上面那條、數字、按鈕、地圖曲線的框） */
+body.tgs[data-gstyle="scifi"] {
+  --tg-bg: linear-gradient(rgba(61,242,255,.05) 1px, transparent 1px) 0 0 / 24px 24px, linear-gradient(90deg, rgba(61,242,255,.05) 1px, transparent 1px) 0 0 / 24px 24px, #04070B;
+  --tg-panel: rgba(61,242,255,.04); --tg-line: rgba(61,242,255,.3); --tg-ink: #E8FFFF; --tg-soft: rgba(61,242,255,.78);
+  --tg-acc: #3DF2FF; --tg-acc-line: #3DF2FF; --tg-acc-ink: #02161A; --tg-rec: rgba(61,242,255,.06);
+  --tg-font: Orbitron, "Barlow Condensed", sans-serif; --tg-glow: 0 0 8px rgba(61,242,255,.55); --tg-radius: 4px;
+}
+body.tgs[data-gstyle="retro"] {
+  --tg-bg: repeating-linear-gradient(93deg, rgba(255,214,160,.03) 0 2px, rgba(0,0,0,0) 2px 9px), linear-gradient(#1E1610, #120D09);
+  --tg-panel: #241A13; --tg-line: #6B5434; --tg-ink: #EFE6CF; --tg-soft: #B9A57E;
+  --tg-acc: linear-gradient(#C8402A, #9E2F1D); --tg-acc-line: #E07A5F; --tg-acc-ink: #FFF5E6; --tg-rec: #2A1E15;
+  --tg-font: Oswald, "Barlow Condensed", sans-serif; --tg-glow: none; --tg-radius: 12px;
+}
+body.tgs[data-gstyle="vfd"] {
+  --tg-bg: #030504;
+  --tg-panel: #06100C; --tg-line: #17302A; --tg-ink: #5CF2C2; --tg-soft: #FFB547;
+  --tg-acc: #FFB547; --tg-acc-line: #FFB547; --tg-acc-ink: #1A0F00; --tg-rec: #08100D;
+  --tg-font: "Share Tech Mono", ui-monospace, monospace; --tg-glow: 0 0 6px rgba(92,242,194,.6); --tg-radius: 8px;
+}
+body.tgs[data-gstyle="synth"] {
+  --tg-bg: linear-gradient(#0A0220, #1A0636 55%, #0A0220);
+  --tg-panel: rgba(255,46,136,.06); --tg-line: rgba(255,46,136,.4); --tg-ink: #3DF2FF; --tg-soft: #FF9CCB;
+  --tg-acc: linear-gradient(90deg, #FF2E88, #FF8A3D); --tg-acc-line: #FF2E88; --tg-acc-ink: #FFFFFF; --tg-rec: rgba(255,46,136,.08);
+  --tg-font: "Barlow Condensed", sans-serif; --tg-glow: 0 0 10px rgba(61,242,255,.6); --tg-radius: 14px;
+}
+body.tgs[data-gstyle="nixie"] {
+  --tg-bg: radial-gradient(120% 70% at 50% 45%, #1A100A, #080504);
+  --tg-panel: #120B07; --tg-line: #4A3826; --tg-ink: #FFD0A0; --tg-soft: #C9A35E;
+  --tg-acc: linear-gradient(#D9B46A, #8F6C33); --tg-acc-line: #E8C984; --tg-acc-ink: #24170A; --tg-rec: #1A110B;
+  --tg-font: "Barlow Condensed", sans-serif; --tg-glow: 0 0 6px #FF7A1F, 0 0 16px rgba(255,90,0,.6); --tg-radius: 12px;
+}
+body.tgs[data-gstyle="legacy"] {
+  --tg-bg: radial-gradient(120% 60% at 50% 45%, #120A0A, #030303);
+  --tg-panel: #0B0B0D; --tg-line: rgba(255,60,50,.35); --tg-ink: #FFFFFF; --tg-soft: #FF7A70;
+  --tg-acc: linear-gradient(#FF2A1F, #C2160E); --tg-acc-line: #FF4A40; --tg-acc-ink: #FFFFFF; --tg-rec: #120808;
+  --tg-font: "Barlow Condensed", sans-serif; --tg-glow: 0 0 6px rgba(255,255,255,.35); --tg-radius: 12px;
+}
+body.triplive.tgs[data-view="trip"] .app { background: var(--tg-bg); }
+body.triplive.tgs[data-view="trip"] #screenTrip .trecbar { background: var(--tg-rec); border-color: var(--tg-line); color: var(--tg-ink); border-radius: var(--tg-radius); }
+body.triplive.tgs[data-view="trip"] #screenTrip .trecbar .gps { color: var(--tg-soft); }
+body.triplive.tgs[data-view="trip"] #screenTrip .trecbar time { font-family: var(--tg-font); }
+body.triplive.tgs:not(.tripfocus)[data-view="trip"] #screenTrip .tpanel,
+body.triplive.tgs:not(.tripfocus)[data-view="trip"] #screenTrip .tstats .stat,
+body.triplive.tgs[data-view="trip"] #screenTrip .tmap,
+body.triplive.tgs[data-view="trip"] #screenTrip .tchart { background: var(--tg-panel); border-color: var(--tg-line); border-radius: var(--tg-radius); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tstats .stat b { color: var(--tg-ink); font-family: var(--tg-font); text-shadow: var(--tg-glow); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tstats .stat b small,
+body.triplive.tgs[data-view="trip"] #screenTrip .tstats .stat span,
+body.triplive.tgs[data-view="trip"] #screenTrip .tchart header { color: var(--tg-soft); }
+body.triplive.tgs.tripfocus[data-view="trip"] #screenTrip .tstats .stat + .stat { border-left-color: var(--tg-line); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tbtns button { background: var(--tg-panel); border-color: var(--tg-line); color: var(--tg-ink); border-radius: var(--tg-radius); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tbtns button.primary { background: var(--tg-acc); border-color: var(--tg-acc-line); color: var(--tg-acc-ink); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tbtns button.tfocus[aria-pressed="true"] { color: var(--tg-acc-line); border-color: var(--tg-acc-line); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tgauge .pace { color: var(--tg-soft); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tgauge .pace b { color: var(--tg-ink); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tgsel { background: var(--tg-panel); border-color: var(--tg-line); color: var(--tg-ink); border-radius: var(--tg-radius); }
+body.triplive.tgs[data-view="trip"] #screenTrip .tgsel .k, body.triplive.tgs[data-view="trip"] #screenTrip .tgsel svg { color: var(--tg-soft); }
+/* 手機打橫：選面板那張變寬，一排五個 */
+@media (orientation: landscape) and (max-height: 600px) {
+  #screenTrip .tgsel { height: 32px; font-size: 12px; }
+  .tgsheet { max-width: 760px; gap: 10px; padding-top: 6px; }
+  .tgsheet .tgpick { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .tgsheet .gprev { height: 84px; }
+  .tgsheet .gprev .gpv { transform: scale(.26); }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  body.triplive:not(.tripfocus) #screenTrip .race .rtiles div { padding: 2px 8px 2px; }
+  body.triplive:not(.tripfocus) #screenTrip .race .rdiff { height: 18px; }
+}
+body.triplive.tgs[data-gstyle="vfd"]:not(.tripfocus)[data-view="trip"] #screenTrip .tstats .stat b { font-size: 23px; letter-spacing: -.04em; }
+
+/* ---------- 行車紀錄：錄影＋記錄 ---------- */
+
+button.tcamgo {
+  width: 100%; margin-top: 10px; height: 52px; border-radius: 16px;
+  border: 1.5px solid var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--accent);
+  font-size: 16px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 8px;
+}
+button.tcamgo:hover:not(:disabled) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+button.tcamgo svg { width: 20px; height: 20px; }
+.tcamnote { margin: 10px 4px 0; color: var(--ink-soft); font-size: 12.5px; line-height: 1.6; text-align: center; }
+@media (orientation: landscape) and (max-height: 600px) {
+  /* 沒在記：「開始記錄」和「錄影＋記錄」並排，左欄才放得下 */
+  body:not(.triplive) #screenTrip .tpanel { flex-flow: row wrap; align-content: flex-start; column-gap: 8px; }
+  body:not(.triplive) #screenTrip .tpanel > * { flex: 0 0 100%; }
+  body:not(.triplive) #screenTrip .tpanel > button.tstart,
+  body:not(.triplive) #screenTrip .tpanel > button.tcamgo { flex: 1 1 0; min-width: 0; width: auto; margin-top: 8px; height: 42px; font-size: 15px; padding: 0 8px; }
+  #screenTrip .tcamnote { display: none; }
+}
+
+/* 錄影中整頁鎖住：手指拖不會讓後面的頁面跟著滑，也不會拉出下拉回彈 */
+html.tcamopen, body.tcamopen { overflow: hidden; overscroll-behavior: none; height: 100%; }
+body.tcamopen { position: fixed; inset: 0; width: 100%; }
+#tripGaugeWrap { z-index: 60; }
+.tcam {
+  position: fixed; inset: 0; z-index: 45; background: #000; color: #fff;
+  display: flex; flex-direction: column;
+  touch-action: none; overscroll-behavior: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}
+.tcam .sharesheet { touch-action: pan-y; overscroll-behavior: contain; user-select: text; }
+.tcam-stage { position: relative; flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.tcam-stage canvas { display: block; width: 100%; height: 100%; object-fit: contain; }
+.tcam-stage video { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.tcam-bar {
+  flex: none; height: 118px; padding: 0 30px calc(8px + env(safe-area-inset-bottom, 0px)); background: #050506;
+  display: flex; align-items: center; justify-content: space-around;
+}
+.tcam-side { display: flex; flex-direction: column; align-items: center; gap: 5px; color: #C9CDD3; font-size: 11px; }
+.tcam button.tcam-b {
+  width: 52px; height: 52px; padding: 0; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .14); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+}
+.tcam button.tcam-b:hover:not(:disabled) { background: rgba(255, 255, 255, .22); }
+.tcam-b svg { width: 22px; height: 22px; }
+.tcam button.tcam-stop {
+  width: 76px; height: 76px; padding: 0; border-radius: 50%; border: 4px solid #fff; background: transparent;
+  display: flex; align-items: center; justify-content: center;
+}
+.tcam button.tcam-stop:hover:not(:disabled) { background: rgba(255, 255, 255, .08); border-color: #fff; }
+.tcam-stop span { width: 30px; height: 30px; border-radius: 7px; background: #FF3B2F; }
+.tcam-msg {
+  position: absolute; left: 20px; right: 20px; top: 50%; transform: translateY(-50%); max-width: 420px; margin: 0 auto;
+  padding: 20px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line-mid); color: var(--ink);
+}
+.tcam-msg p { margin: 0; font-size: 15px; line-height: 1.6; }
+.tcam-msg .btnrow { margin: 16px 0 0; }
+.tcam .tcam-sheet { z-index: 2; }
+@media (orientation: landscape) {
+  .tcam { flex-direction: row; }
+  .tcam-bar { width: 100px; height: auto; flex-direction: column; padding: 18px 0; padding-right: env(safe-area-inset-right, 0px); }
+  .tcam-side span { display: none; }
+}
+
+/* 影片上要放什麼 */
+.tco { display: flex; flex-direction: column; }
+.tco-row { display: flex; align-items: center; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.tco-row:last-child { border-bottom: 0; }
+.tco-t { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tco-t b { font-size: 16px; font-weight: 700; }
+.tco-t span { color: var(--ink-soft); font-size: 12.5px; }
+.tco button.tco-g { height: 34px; padding: 0 11px; border-radius: 9px; font-size: 13px; background: var(--surface-2); flex: none; }
+.tco button.tco-sw {
+  flex: none; position: relative; width: 52px; height: 30px; padding: 0; border-radius: 15px; border: 0; background: var(--line-strong);
+}
+.tco button.tco-sw[aria-checked="true"] { background: var(--accent); }
+.tco button.tco-sw:hover:not(:disabled) { border: 0; filter: brightness(1.08); }
+.tco-sw i { position: absolute; left: 3px; top: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; transition: transform .15s; }
+.tco-sw[aria-checked="true"] i { transform: translateX(22px); }
+.tco-q { flex: none; display: flex; padding: 3px; gap: 3px; border-radius: 11px; border: 1px solid var(--line-strong); }
+.tco-q button { height: 32px; padding: 0 10px; border: 0; border-radius: 8px; font-size: 13px; color: var(--ink-soft); }
+.tco-q button[aria-pressed="true"] { background: var(--surface-2); color: var(--ink); font-weight: 700; }
+.tco-note { margin: 0; color: var(--ink-soft); font-size: 12.5px; line-height: 1.6; }
+
+/* 影片存好了 */
+.tcs { display: flex; gap: 16px; align-items: center; }
+.tcs-thumb { position: relative; flex: none; width: 120px; height: 213px; border-radius: 12px; overflow: hidden; background: #000; border: 1px solid var(--line-mid); }
+.tcs-thumb.land { width: 200px; height: 113px; }
+.tcs-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tcs-thumb span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 40px; height: 40px; border-radius: 50%; background: rgba(0, 0, 0, .55); display: flex; align-items: center; justify-content: center; }
+.tcs-thumb span svg { width: 18px; height: 18px; color: #fff; margin-left: 2px; }
+.tcs-info { min-width: 0; display: flex; flex-direction: column; gap: 6px; color: var(--ink-mid); font-size: 14px; }
+.tcs-info b { color: var(--ink); font-size: 16px; }
+.tcs-info em { font-style: normal; font-weight: 700; color: var(--ink); }
+.tcs-btns { margin: 0; }
+.tcs-btns > * { display: flex; align-items: center; justify-content: center; gap: 8px; }
+.tcs-btns svg { width: 18px; height: 18px; }
+.tcs-btns .btnlike { height: 54px; border-radius: 15px; font-size: 16px; }
+.tcs-btns .btnlike.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.tcs-note { text-align: center; }
+@media (orientation: landscape) and (max-height: 600px) {
+  .tcam .sharesheet { max-width: 560px; gap: 12px; }
+  .tco-row { padding: 7px 0; }
+  .tcs-thumb { width: 90px; height: 160px; }
+}
+/* 轉過手機、分成好幾段 */
+.tcs-list { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.tcs-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.tcs-rt { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.tcs-rt b { font-size: 15px; }
+.tcs-rt span { color: var(--ink-soft); font-size: 12.5px; }
+.tcs-rb { flex: none; display: flex; gap: 6px; }
+.tcs-rb > * { display: inline-flex; align-items: center; gap: 5px; }
+.tcs-rb svg { width: 15px; height: 15px; }
+.tcs-rb .btnlike.small { height: 36px; border-radius: 10px; font-size: 13px; }
+.tcs-rb .btnlike.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.tcs-rb button.small { height: 36px; border-radius: 10px; }
+
+/* 只看時速：再放大（內容 58 起）。腳踏車、跑步只有兩位數（data-n="2"），數字可以撐到快滿版；
+   SVG 面板裡的時速數字也放大 */
+@media (orientation: portrait), (min-height: 601px) {
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="2"] .big { font-size: min(86vw, 46vh); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="3"] .big { font-size: min(60vw, 42vh); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="2"] .simple .big { font-size: min(54vw, 36vh); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="3"] .simple .big { font-size: min(36vw, 34vh); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="2"] .race .rnum { font-size: min(64vw, 34vh); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="3"] .race .rnum { font-size: min(44vw, 28vh); }
+}
+@media (orientation: landscape) and (max-height: 600px) {
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="2"] .big { font-size: min(80vh, 40vw); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="2"] .simple .big { font-size: min(80vh, 34vw); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="3"] .simple .big { font-size: min(70vh, 28vw); }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-n="2"] .race .rnum { font-size: min(60vh, 30vw); }
+}
+body.tripfocus[data-view="trip"] #screenTrip .tgauge .dial .num { font-size: 66px; }
+body.tripfocus[data-view="trip"] #screenTrip .tgauge .arcg .num { font-size: 138px; }
+body.tripfocus[data-view="trip"] #screenTrip .tgauge .gsf text.orb.hl { font-size: 106px; transform: translateY(12px); }
+/* 直的：科幻錶寬度不夠撐高度，放大一點，最外圈的細線切掉一點沒關係 */
+@media (orientation: portrait) {
+  body.tripfocus[data-view="trip"] #screenTrip .tpanel { overflow: hidden; }
+  body.tripfocus[data-view="trip"] #screenTrip .tgauge[data-kind="scifi"] svg { transform: scale(1.16); }
+}
+body.tripfocus[data-view="trip"] #screenTrip .tgauge .glg text.lgnum { font-size: 40px; }

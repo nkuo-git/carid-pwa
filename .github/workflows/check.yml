@@ -1,0 +1,31 @@
+name: 檢查
+
+# 網頁的版號有沒有一致、每個分頁打不打得開。不會發行任何東西。
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: 版號一致
+        run: node scripts/bump-web.mjs --check
+      - name: 裝測試用的瀏覽器
+        working-directory: tests
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: 每個分頁打開一次
+        working-directory: tests
+        run: npm test

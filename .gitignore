@@ -3,7 +3,9 @@ android/key.properties
 *.jks
 *.keystore
 
-# 建置產物
+node_modules/
+
+# 編譯產物
 android/.gradle/
 android/build/
 android/app/build/

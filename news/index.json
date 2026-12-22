@@ -2,6 +2,912 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-20-how",
+   "date": "2026-12-20",
+   "kind": "how",
+   "title": "碟煞：像夾子夾轉盤一樣把車停下來",
+   "lede": "碟煞是利用卡鉗夾緊隨車軸旋轉的煞車盤，藉由摩擦將動能轉換為熱能排出的制軔裝置。",
+   "sections": [
+    {
+     "h": "它在做什麼",
+     "p": [
+      "碟式煞車主要由煞車盤、卡鉗與兩側的煞車來令片組成。多數機動車輛採用液壓控制，當踩下煞車時，卡鉗會把來令片往兩側壓緊隨車輪旋轉的煞車盤。這項動作透過摩擦力減緩旋轉軸的速度，將車輛行進的動能轉化為熱能並釋放到空氣中，達到減速或停車的目的。"
+     ]
+    },
+    {
+     "h": "怎麼運作",
+     "p": [
+      "煞車盤多以灰鑄鐵打造，少數高階車款會使用碳纖維或陶瓷複合材質。為了散熱，許多車輛會採用中空且帶有散熱鰭片的通風碟，常見於負載較重的前輪。有些盤面還會加工打孔或劃線，藉此加快散熱、排除粉塵與水氣，防止雨天在碟盤與來令片之間形成水膜。",
+      "煞車卡鉗主要分為固定卡鉗與浮動卡鉗兩種型式。除了單體式碟盤，也有由輕量合金中心盤搭配外摩擦環的雙件式煞車盤；若是採用浮動襯套連結，能讓內外兩部分在受熱時以不同比例膨脹收縮，減少高溫變形的風險，同時減輕關鍵的簧下重量。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "與鼓煞相比，碟煞的通風散熱更好，不容易因為零件過熱而產生煞車熱衰退，涉水受潮後的恢復速度也更快。此外，碟煞沒有鼓煞那種自煞放大效應，煞車力道與踩踏施力成正比，駕駛腳感更加線性好掌握，也能有效降低車輪鎖死的機率。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Disc brake",
+     "url": "https://en.wikipedia.org/wiki/Disc_brake"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E7%9B%98%E5%BC%8F%E5%88%B6%E5%8A%A8"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Disk_brake_dsc03682.jpg/1280px-Disk_brake_dsc03682.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "佚名／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-12-19-new",
+   "date": "2026-12-19",
+   "kind": "new",
+   "title": "第14代Skyline發表 裕隆日產積極評估中",
+   "lede": "Nissan正式發表第14代Skyline，配備3.0升V6雙渦輪，裕隆日產積極評估引進。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "Nissan 正式發表了全新第 14 代 Skyline。新車最受矚目的焦點在於動力系統，搭載了 3.0 升 V6 雙渦輪增壓引擎，原廠也同步提供 9 速自排以及滿足純粹操駕樂趣的 6 速手排兩種變速箱設定。",
+      "至於台灣市場方面，總代理裕隆日產已經表示正在積極評估引進中。這代表喜愛這款經典性能房車的台灣車友，未來將很有機會在國內市場迎來全新世代的 Skyline。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "U-CAR新聞",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pODBIUDQtem5lY05Yb0hUWV8wNFBNQzl3aHV6MVJGRnZBMko1V0JpMUV2Q05BZVFGR2lJVEczc2hPZlk1MmRQREFSX1AtdEIwMy1OTDBGSQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-13-how",
+   "date": "2026-12-13",
+   "kind": "how",
+   "title": "汪克爾引擎：不用活塞上下跑，靠三角形旋轉發力",
+   "lede": "汪克爾引擎是沒有往復活塞的內燃機，利用三角形轉子在燃燒室內旋轉，直接將壓力轉換為旋轉動力。",
+   "sections": [
+    {
+     "h": "沒有活塞的三角形心臟",
+     "p": [
+      "一般引擎大多靠活塞在汽缸裡上下來回跑，再透過連桿帶動曲軸轉動。汪克爾引擎則拿掉活塞，核心是一個斷面類似勒洛三角形的轉子。在市面普及的量產設計中，外殼形狀像個橫躺的八字形而且固定不動，整個結構只有少數轉動零件，由三角形轉子在偏心軸上旋轉，體積小而且重量非常輕。"
+     ]
+    },
+    {
+     "h": "怎麼運作",
+     "p": [
+      "運作時，三角形轉子的三個面把外殼空間切成三個獨立腔室。轉子繞著偏心軸旋轉，運動方式很像在搖呼啦圈，轉子每完整自轉一圈，輸出的偏心軸就會轉三圈。",
+      "隨著轉子轉動，三個腔室的容積會持續改變，同步進行進氣、壓縮、燃燒膨脹與排氣四個行程。傳統四行程引擎每轉兩圈才作功一次，汪克爾引擎的轉子轉一圈就能作功三次，而且不需要傳統氣門零件就能自然開閉進排氣埠。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "因為轉子運轉是圓周運動，沒有活塞直線往返的衝擊，開起來的震動和噪音都相當小，轉速上升也非常輕快。不過它在基本汽油架構下的熱效率較低，加上進氣、壓縮、燃燒與排氣都在固定位置發生，會造成外殼冷熱負擔很不均勻，轉子頂端氣封的密封抗磨也是需要面對的挑戰。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Wankel engine",
+     "url": "https://en.wikipedia.org/wiki/Wankel_engine"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E6%B1%AA%E5%85%8B%E7%88%BE%E5%BC%95%E6%93%8E"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Wankel_Cycle_anim_en.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "User:Y_tambe／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-12-12-new",
+   "date": "2026-12-12",
+   "kind": "new",
+   "title": "Qashqai預售價出爐 125.9萬起",
+   "lede": "Nissan Qashqai展開預接單，預接單價125.9萬元起，預計12月底正式開賣。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "台灣休旅車市場又有新選擇，Nissan全新休旅Qashqai正式釋出預接單價，新車開出125.9萬元起的價格展開接單。對於關注這款新車的台灣消費者來說，終於有明確的價格資訊可以參考。",
+      "依照目前公布的規劃，Nissan Qashqai預計將在12月底正式開賣。如果大家近期正好在物色休旅車款，不妨持續留意月底正式上市的消息。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "地球黃金線",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41Z0tMcExNRGZhMFY5TktRTk9wY1NKdmdQRU5acDlURmhGc1hjZ29ONm9IVzEyRGI1UUc5NTkwaUNwODh6eVFtZWZ4MklwUF9DUFE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-lux",
+   "date": "2026-12-09",
+   "kind": "lux",
+   "title": "Mercedes-AMG One",
+   "lede": "這是一台將一級方程式賽車技術直接搬到一般道路上的限量油電跑車，擁有極致的賽道性能與獨特的身份象徵。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Mercedes-AMG One 是一台搭載源自F1賽車技術的限量高性能雙動力油電跑車。它採用了與 Mercedes-AMG F1 W06 賽車相同架構的 1.6 升 V6 渦輪增壓引擎，搭配四具電動馬達，能爆發出高達 1,063 PS 的總馬力，極速可達每小時 352 公里。這台車的開發過程獲得了F1世界冠軍車手路易斯·漢米爾頓的參與，量產版本更在紐柏林北環賽道創下最速合法量產車的紀錄。",
+      "全球限量生產 275 台的 AMG One 售價為每台 272 萬美元，且在發表前就已全部售罄。為了維持車輛的稀有與獨特性，即使訂單超過預期產量的四倍，廠方仍拒絕增加產量。所有的車輛皆由 Mercedes-AMG 純手工打造，首輛車已於 2023 年 1 月交付給車主。車主在行駛 50,000 公里後，也必須將車輛送回進行引擎翻新。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "這台車的外觀設計主要為了追求極佳的空氣力學表現。車頭配備可調式前分流器主動翼片與專為前輪拱開發的可動板條，車頂設有進氣口，車身後半部則有一道大型空氣力學鰭片。車尾搭載具有 DRS 系統的雙節式可延伸尾翼，並採用與 F1 賽車風格相似的中置排氣尾管，搭配具備 NACA 碳纖維開孔的專屬 10 幅鍛造鋁合金輪圈與中鎖式輪圈螺母。"
+     ]
+    }
+   ],
+   "make": "Mercedes-AMG",
+   "specs": [
+    [
+     "引擎與馬達",
+     "1.6升V6渦輪增壓引擎加四具電動馬達"
+    ],
+    [
+     "總馬力",
+     "1,063 PS (1,049 hp)"
+    ],
+    [
+     "極速",
+     "352 km/h"
+    ],
+    [
+     "0-100 km/h加速",
+     "2.9 秒"
+    ],
+    [
+     "產量",
+     "全球限量 275 台"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Mercedes-AMG One",
+     "url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg/1280px-Mercedes-AMG_One_at_the_2022_Goodwood_Festival_of_Speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Andrew Basterfield／CC BY-SA 2.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-12-06-how",
+   "date": "2026-12-06",
+   "kind": "how",
+   "title": "四行程引擎：活塞跑四趟怎麼讓車子前進",
+   "lede": "它是最常見的內燃機，透過活塞在汽缸內完成四個行程轉動曲軸，將燃料轉化為車輛前進的動力。",
+   "sections": [
+    {
+     "h": "前兩個動作：吸氣與壓縮",
+     "p": [
+      "四行程引擎運作時，活塞會在汽缸裡來回跑四趟，帶動曲軸旋轉兩圈。第一步是進氣衝程，活塞從頂點往下降產生負壓，進氣閥開啟，把空氣和燃料的混合氣吸進汽缸裡。",
+      "第二步是壓縮衝程，這時進氣閥和排氣閥都會緊緊關閉，活塞從汽缸底部往上升，強力壓縮這團混合氣。這個預先壓縮的步驟是運作核心，能大幅提高後續燃燒做功的效率。"
+     ]
+    },
+    {
+     "h": "後兩個動作：爆發與排氣",
+     "p": [
+      "緊接著是燃燒衝程，當活塞來到頂點，汽油引擎會由火星塞點火，柴油引擎則靠高壓縮產生的高熱自燃。油氣燃燒膨脹的力量會強力將活塞往下推，產生實質的機械功來轉動曲軸，這也是整個循環中唯一真正出力推動車輛的行程。",
+      "最後則是排氣衝程，排氣閥打開，活塞再次往上移動，把燃燒完的廢氣排出汽缸外，結束這輪循環並準備開始下一次進氣。"
+     ]
+    },
+    {
+     "h": "延伸的引擎設計與特性",
+     "p": [
+      "相較於早期未壓縮混合氣、效率僅約百分之十二的引擎，加入壓縮設計的奧托循環引擎效率能達到接近三成。此外，後續發展出的 Atkinson 循環引擎，透過讓動力行程長於壓縮行程來提高熱效率，雖然犧牲了動力密度，但如今已被應用在某些現代油電車上。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Four-stroke engine",
+     "url": "https://en.wikipedia.org/wiki/Four-stroke_engine"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%9B%9B%E5%86%B2%E7%A8%8B%E5%BE%AA%E7%8E%AF"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/4StrokeEngine_Ortho_3D_Small.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "Zephyris／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-12-05-new",
+   "date": "2026-12-05",
+   "kind": "new",
+   "title": "新款 Subaru Crosstrek tb 預告登場",
+   "lede": "日本預告推出新款 Subaru Crosstrek tb，除了 1.8L 渦輪回歸，車寬也加寬 20mm。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "喜歡日系休旅的朋友可以留意了，日本市場近期釋出新款 Subaru Crosstrek tb 的預告消息。這次改款最吸引人的地方，在於許多車迷期盼的 1.8L 渦輪增壓動力總算正式回歸，讓整體動力規格更有看頭。",
+      "除了渦輪引擎重新歸隊，原廠也針對車身尺碼做了調整，新款車型的車寬比起以往加寬了 20mm。透過外觀車體寬度的擴展，不僅讓整體視覺感受更加厚實穩重，也讓人相當期待它後續在市場上的實際表現。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "UDN",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43Rzd0alhBMFUwbWF6M2taTnRQYkNOWGtMZ18wejVxXzY4bmtCZENiQ3lkODYtXzJDbUZLeFJaRFVVWW9vLUpCeFdEb3ZWMm1oTmY3N3lMUE1ZUdIBX0FVX3lxTE5xNUxISjQtdExKWTdFTGk0aHJUVEYxTUp1SzEwYURwOUNqS29OV2FLMVgtSlVSQnRxbW9URWhwaHRoejRzSktVZTE1RDU5c1ZOSHZvRXF2SXpZTjVkRzlz?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-how",
+   "date": "2026-11-29",
+   "kind": "how",
+   "title": "ESC 電子車身動態穩定系統：救命的防滑神隊友",
+   "lede": "當你在濕滑路面不小心打滑或轉向失控時，ESC 會自動幫你踩煞車、調整動力，把車子拉回你想去的方向。",
+   "sections": [
+    {
+     "h": "它在做什麼",
+     "p": [
+      "開車在路上，最怕遇到路面濕滑或是緊急閃避時車子打滑。這時候，車上的電子穩定控制系統就會默默跳出來幫忙。英文常叫做 Electronic stability control，有些車廠也會叫它 ESP 或 DSC。",
+      "根據統計，這項技術能減少相當大比例的致命車禍，也因為這樣，許多國家像是美國、歐盟跟加拿大，後來都規定新車一定要標配這個防滑系統。"
+     ]
+    },
+    {
+     "h": "怎麼運作",
+     "p": [
+      "平常開車時，系統會一直默默盯著方向盤轉的角度，還有車子實際上往哪裡開。如果它發現車子開始不聽話、出現轉向不足或是轉向過度時，就會馬上介入。",
+      "它會自動對特定的車輪個別施加煞車，製造出轉向的力量來對抗打滑，同時有些系統也會減少引擎的動力，幫助車子回到駕駛想要的方向。不管是乾柏油路還是結冰的路面，它都能運作。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "這套系統反應比一般駕駛還要快，常常在你還沒意識到車子快失控之前，它就已經把車身救回來了。不過要注意的是，它並不是讓你在過彎時跑得更快，而是幫你在濕滑路面上減少失控的機會。各個車廠對這套系統也有不同的名字，像 GM 集團叫 StabiliTrak，Ford 叫 AdvanceTrac，但基本原理都是一樣的。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Electronic stability control",
+     "url": "https://en.wikipedia.org/wiki/Electronic_stability_control"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E7%94%B5%E5%AD%90%E7%A8%B3%E5%AE%9A%E7%A8%8B%E5%BA%8F"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Kontrollleuchte_ESP_2_black.svg/1280px-Kontrollleuchte_ESP_2_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "de:Benutzer:chris828／Copyrighted free use，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-28-new",
+   "date": "2026-11-28",
+   "kind": "new",
+   "title": "Toyota全新Innova Hycross發表",
+   "lede": "Toyota發表全新Innova Hycross，採2.0升油電並支援酒精燃料。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "Toyota 發表了全新 Innova Hycross，這次特別將油電動力與彈性燃料技術結合。新車搭載在地生產的 2.0 升油電系統，最大的特色在於具備廣泛的燃料相容性，可以對應 E20 到 E85 的酒精汽油燃料。這套油電動力不僅兼顧節能特性，也讓車輛在使用不同比例的生質燃料時更具彈性。",
+      "在實用機能與操駕方面，全新 Innova Hycross 具備三種駕駛模式，讓駕駛能依照當下的路況自由切換。車內空間同樣維持靈活配置，原廠規劃了七人座與八人座兩種座椅設定，滿足多人乘載的空間需求。對於常常需要載著全家大小出門的買家來說，這款多座油電車款相當符合日常需求。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Motor1",
+     "url": "https://www.motor1.com/news/816967/toyota-innova-hycross-flex-hybrid/"
+    }
+   ],
+   "img": "https://cdn.motor1.com/images/mgl/g42xmg/s3/toyota-innova-hycross-flex-fuel-hybrid-india.jpg"
+  },
+  {
+   "id": "2026-11-25-lux",
+   "date": "2026-11-25",
+   "kind": "lux",
+   "title": "LFA",
+   "lede": "這是 Lexus 耗費多年打造的限量超跑，搭載令人震撼的 V10 自然進氣引擎與碳纖維車體，是日本車壇的極致工藝代表。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Lexus LFA 的開發計畫最早從 2000 年就已經展開，原本是為了展現豐田集團與旗下 Lexus 品牌的性能實力而生的概念車。歷經多年的測試與修改，車身大量採用碳纖維增強複合型聚合物（CFRP），不僅大幅減輕車身重量，也具備極佳的車體剛性。",
+      "這台車最大的亮點之一，就是由豐田與山葉共同開發的 4.8 升 V10 自然進氣引擎。這具引擎的拉轉速度極快，甚至快到傳統機械儀表無法即時反應，因此必須改用數位儀表盤。它的排氣聲浪更經過山葉特別調校，被工程師形容為如同一級方程式賽車般的天使之聲。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "LFA 擁有流線的雙門跑車造型，車尾配置了能自動調節的尾翼來提升高速行駛時的穩定性。車尾下方採用醒目的三出排氣管設計，並以倒三角形的方式排列，搭配獨特的輪圈造型與車身線條，散發出濃厚的超級跑車氣息。"
+     ]
+    }
+   ],
+   "make": "Lexus",
+   "specs": [
+    [
+     "生產年份",
+     "2010至2012"
+    ],
+    [
+     "產量",
+     "500輛"
+    ],
+    [
+     "引擎",
+     "4.8 L 1LR-GUE V10"
+    ],
+    [
+     "馬力",
+     "560 PS (553 hp)"
+    ],
+    [
+     "扭力",
+     "480 Nm"
+    ],
+    [
+     "0–97 km/h加速",
+     "3.6 秒"
+    ],
+    [
+     "極速",
+     "325 km/h"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Lexus LFA",
+     "url": "https://en.wikipedia.org/wiki/Lexus_LFA"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%87%8C%E5%BF%97LFA"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lexus_LFA_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "Tennen-Gas／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-22-how",
+   "date": "2026-11-22",
+   "kind": "how",
+   "title": "可變氣門正時：如何讓引擎呼吸更靈活",
+   "lede": "它是隨引擎轉速與運作狀況，主動改變氣門開閉時機的技術，能兼顧省油、低排污與動力表現。",
+   "sections": [
+    {
+     "h": "為什麼氣門時機需要改變",
+     "p": [
+      "活塞式引擎靠氣門進氣與排氣。傳統引擎的氣門開閉時機是固定的，但引擎在不同轉速下的需求完全不同：低轉速需要氣門適時關閉以維持燃燒效率，高速運轉時則需要吸入大量空氣。如果時機固定，就必須向性能或油耗妥協，無法在所有轉速下都發揮最佳效率。"
+     ]
+    },
+    {
+     "h": "凸輪軸如何動態調節",
+     "p": [
+      "引擎內部通常由凸輪軸推動氣門。最常見的凸輪相位調整，是改變凸輪軸相對於曲軸的角度，讓氣門提早或延後開啟與關閉。早期系統多採分段調整，例如轉速高於特定數值才切換設定；現在先進的系統則能無段連續調節，隨時對應當下的轉速與工況。",
+      "透過調整氣門時機，例如延後或提早關閉進氣門，能減少引擎的泵氣損失並降低氮氧化物排放，甚至調整排氣門也能留下部分廢氣，達到類似廢氣再循環的效果。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "這項技術讓引擎不再需要在低速扭力與高速動力之間二選一。在市區低負載行駛時能提高燃油經濟性並減少污染，當需要加速拉高轉速時，又能讓氣門配合進氣需求，兼顧日常省油與順暢的動力輸出。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Variable valve timing",
+     "url": "https://en.wikipedia.org/wiki/Variable_valve_timing"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%8F%AF%E5%8F%98%E6%B0%94%E9%97%A8%E6%AD%A3%E6%97%B6"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/K20_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "Joe Flores／CC BY-SA 3.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-21-new",
+   "date": "2026-11-21",
+   "kind": "new",
+   "title": "Mercedes-Benz全新GLB與GLC electric登台",
+   "lede": "賓士全新GLB與GLC electric雙車齊發正式登台上市。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "賓士這禮拜在台灣帶來了全新休旅陣容，讓車迷朋友期待的全新 GLB 以及 GLC electric 正式在國內發表上市。這兩款新車的加入，讓喜愛三芒星品牌的消費者有了更多樣化的休旅選擇。",
+      "這次正式公布的售價部分，全新引進的車型分別有著不同的價格定位，其中新台幣 199 萬元與 254 萬元起。喜歡這兩款新世代休旅車的朋友，現在已經可以開始關注相關的賞車與購車資訊了。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "7Car 小七車觀點",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LRnczQXJxM2VGaGRVeFFicEl4QzdHaFROc196eHpIMlpObm11Xzh5Wi1TelBjRzFHTUhlMi1PSGV6MFVUVHlHMjJva082R2hRd3c?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-18-lux",
+   "date": "2026-11-18",
+   "kind": "lux",
+   "title": "Valkyrie",
+   "lede": "這是一台由亞德里安·紐維構思、結合F1技術與公路合法性的限量油電超跑，也是極致空力與自然進氣V12引擎的代表作。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Aston Martin Valkyrie 是由英國車廠 Aston Martin、Red Bull Racing Advanced Technologies 以及多家技術夥伴共同打造的結晶。當時擔任 Red Bull Racing 首席技術官的亞德里安·紐維直接參與了設計，目標是打造一台既能在賽道奔馳、又符合公路法規的超級跑車。",
+      "動力心臟搭載了由考斯沃斯定製的 6.5 升自然吸氣 V12 引擎，轉速紅線高達 11,100 rpm，是量產公路車史上動力最強的自然吸氣引擎。結合 Integral Powertrain Ltd 與 Rimac 共同開發的油電混合動力系統後，能輸出高達 1,176 PS 的綜效馬力，展現出驚人的性能數據。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "Valkyrie 的外觀設計極具空氣動力學特性，底盤採用開放式設計，運用伯努利定律和文丘里效應來產生強大的地面效應。車頂進氣口、前軸上方的間隙、大型前分流器以及車頂部的排氣管設計，都讓它帶有強烈的 F1 賽車風格。其車身採用全碳纖維材質，車輪則使用輕量化鎂合金與中心鎖螺母，Spider 車型更配置了前開式雙曲面蝶翼門。"
+     ]
+    }
+   ],
+   "make": "Aston Martin",
+   "specs": [
+    [
+     "引擎與動力系統",
+     "6.5升自然進氣V12引擎搭配KERS式油電系統"
+    ],
+    [
+     "最大綜效馬力",
+     "1,176 PS (1,160 hp) @ 10,500 rpm"
+    ],
+    [
+     "峰值扭力",
+     "900 N⋅m @ 6,000 rpm"
+    ],
+    [
+     "0–100 km/h 加速",
+     "2.6 秒"
+    ],
+    [
+     "車重",
+     "1,030 kg"
+    ],
+    [
+     "生產年份",
+     "2021年11月至2024年12月"
+    ],
+    [
+     "總產量",
+     "275輛（包含150輛雙門轎跑車、85輛Spider與40輛AMR Pro）"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Aston Martin Valkyrie",
+     "url": "https://en.wikipedia.org/wiki/Aston_Martin_Valkyrie"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E9%98%BF%E6%96%AF%E9%A1%BF%C2%B7%E9%A9%AC%E4%B8%81%E5%A5%B3%E6%AD%A6%E7%A5%9E"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Aston_Martin_Valkyrie_Verification_Prototype_001_Genf_2019_1Y7A5569.jpg/1280px-Aston_Martin_Valkyrie_Verification_Prototype_001_Genf_2019_1Y7A5569.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Alexander Migl／CC BY-SA 4.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-15-how",
+   "date": "2026-11-15",
+   "kind": "how",
+   "title": "機械增壓：引擎怎麼大口深呼吸",
+   "lede": "機械增壓是透過曲軸帶動空氣壓縮機，把更多空氣強制擠進引擎燃燒室，讓車子更有力。",
+   "sections": [
+    {
+     "h": "它在做什麼",
+     "p": [
+      "想像引擎就像人的肺，吸入愈多空氣就能燃燒更多燃料、爆發更多力量。機械增壓就是一個強迫引擎大口呼吸的裝置。它會把進氣氣體壓縮，強行塞更多空氣進去，讓相同排氣量的引擎能榨出更多馬力和扭力。不過因為它的動力是直接從引擎曲軸抽出來的，所以會消耗一點引擎本身的動力。"
+     ]
+    },
+    {
+     "h": "怎麼運作",
+     "p": [
+      "機械增壓器主要是靠皮帶、鏈條或齒輪連接著發動機曲軸來獲得動力。依據空氣傳輸的方式，主要分成正位移增壓器和動態增壓器兩大類。常見的設計有魯式、雙螺旋式和離心式。魯式和雙螺旋式是用轉子把空氣吸進來並推到進氣歧管；離心式則是靠高速旋轉的葉輪把空氣吸入，再透過擴壓器把高速轉成高壓。這些被壓縮的空氣因為溫度會升高，有時候還需要靠中央冷卻器來降溫。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "跟靠廢氣推動的渦輪增壓比起來，機械增壓因為是直接由曲軸帶動，所以轉速一上去就立刻有反應，幾乎沒有渦輪遲滯，油門踩下去的動力輸出非常順暢，低轉速時反應很快。但也因為它隨時都在消耗曲軸的動力，油耗表現通常比較差一點，高轉速時的動力也不如渦輪增壓。正因爲它隨傳隨到的油門反應，所以常被用在對反應要求很高的拖曳賽車或超級跑車上。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Supercharger",
+     "url": "https://en.wikipedia.org/wiki/Supercharger"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E6%9C%BA%E6%A2%B0%E5%A2%9E%E5%8E%8B%E5%99%A8"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Supercharger_Animation_by_Tyroola.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "PatriciaWrites／CC BY-SA 4.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-14-new",
+   "date": "2026-11-14",
+   "kind": "new",
+   "title": "Bentley Flying Spur在台發表",
+   "lede": "全新Bentley Flying Spur在台發表，單圓燈回歸搭配V8油電動力。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "大便龍的萬能軟體週六新車快訊來了！全新Bentley Flying Spur正式在台發表，售價從1380萬元起。這款豪華房車在外型上最受關注的改變，就是經典的單圓燈設計重新回歸，展現出辨識度極高的全新面貌。",
+      "在動力表現方面，這次導入了V8油電動力系統，能夠榨出高達680匹的強悍馬力，兼具環保與性能輸出，提供頂級買家兼具舒適與駕馭樂趣的全新選擇。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "UDN",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDd2pDcHU4aThHMlFiX3JST2hhcmI0V19zeE53eGNYblRHOUc0UzNmODhqblZGUlE4WVZ0RDZtbmpLR3R5eDRnakNjcFBoLXQ0RGtWZGNqRTVmUdIBX0FVX3lxTFBoUXhSTTRNS1FaUXI4cHpzaWZQLTlsN2hFam9WSW5kRlprUkNBcG5FMV9VaHdRU2xlYjFyRGlqWkpBX2l5d0JJMmI2eG5tYzNVYVJIWmZkbE9ETkpSWWw4?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-11-lux",
+   "date": "2026-11-11",
+   "kind": "lux",
+   "title": "Jesko",
+   "lede": "Koenigsegg Jesko 是接替 Agera 的限量超跑，使用 E85 燃料可達 1,600 匹馬力，原廠預估極速達 500 km/h。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "這款車以創辦人父親之名命名，是接替 Agera 的旗艦之作。車輛搭載 5.1 升雙渦輪 V8 引擎，改採 180 度平面曲軸讓紅線轉速拉高至 8,500 rpm，使用 E85 生質燃料時可輸出 1,600 匹馬力。為解決渦輪遲滯，原廠配置了 20 公升碳纖維儲氣槽與電子壓縮機，主動以 20 bar 壓力供氣。",
+      "另一技術核心是自家研發的 LST 光速變速箱，重量僅 90 公斤且換檔只需 20 至 30 毫秒，還能跳過循序換檔直接切入最適檔位。全車限量 125 輛在展覽結束前就售罄，追求極速的 Jesko Absolut 更在 2024 年以 27.83 秒刷新 0–400–0 km/h 世界紀錄。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "它的車門具備向外延伸且離地更高的獨特開法，車頂設有固定螺絲。追求下壓力的 Attack 車型裝有巨大的碳纖維前擾流板與大尾翼；極速導向的 Absolut 車型則取消尾翼與前下擾流，改設雙垂直尾鰭，車長額外延伸 85 mm，後輪更換上可拆卸的空力外蓋。"
+     ]
+    }
+   ],
+   "make": "Koenigsegg",
+   "specs": [
+    [
+     "引擎形式",
+     "5.1 升雙渦輪增壓 V8"
+    ],
+    [
+     "最大馬力",
+     "1,280 hp / 1,600 hp (E85)"
+    ],
+    [
+     "最大扭力",
+     "1,000 N⋅m / 1,500 N⋅m"
+    ],
+    [
+     "變速箱",
+     "10 速 LST 多離合變速箱"
+    ],
+    [
+     "換檔時間",
+     "20 至 30 毫秒"
+    ],
+    [
+     "全球配額",
+     "限量 125 輛"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Koenigsegg Jesko",
+     "url": "https://en.wikipedia.org/wiki/Koenigsegg_Jesko"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0833%29.jpg/1280px-GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Matti Blume／CC BY-SA 4.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-08-how",
+   "date": "2026-11-08",
+   "kind": "how",
+   "title": "油電車的原理：引擎跟馬達怎麼聯手省油？",
+   "lede": "把傳統引擎和電動馬達組合在一起，透過兩種動力的分工與電力回收，讓車子開起來更省油且加速更好。",
+   "sections": [
+    {
+     "h": "油電系統到底在做什麼",
+     "p": [
+      "油電複合動力車（HEV）就像是讓兩個運動員一起接力，傳統內燃機引擎擅長穩定輸出，而電動馬達具備天生更好的能量轉換效率。兩者組成聯合驅動系統，主要目的就是為了帶來比傳統燃油車更好的燃油經濟性，或者更強勁的加速性能。除了常見的乘用車，卡車、巴士甚至飛機也都有類似應用。"
+     ]
+    },
+    {
+     "h": "引擎與馬達怎麼分工運作",
+     "p": [
+      "常見的架構主要有三種：並聯式是引擎與馬達同時連到變速箱一起出力驅動車輪；串聯式則是只有馬達負責驅動車輪，引擎單純作為發電機供電；動力分流則是結合兩者優點，低速像串聯、高速像並聯。車內的能量管理系統會隨時計算，自動調配引擎與電池之間的最佳動力分配。",
+      "現代油電車還配備再生煞車技術，能在減速時把動能回收成電能，存進電池或超級電容中備用。當遇到停等紅燈時，怠速熄火系統會暫時關閉引擎，等起步需要時再重新啟動，減少怠速時的浪費與廢氣。"
+     ]
+    },
+    {
+     "h": "實際開起來有什麼差別",
+     "p": [
+      "因為有電動馬達輔助，油電車通常可以搭配排氣量較小的引擎，在市區走走停停的路況下，電動馬達的介入能讓省油效果特別明顯。而且如果引擎不直接驅動車輪，還能固定在最高效率的狀態運轉發電，整體尾氣排放量也比同尺寸的傳統汽油車來得更低。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Hybrid electric vehicle",
+     "url": "https://en.wikipedia.org/wiki/Hybrid_electric_vehicle"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E6%B7%B7%E5%90%88%E5%8A%A8%E5%8A%9B%E7%94%B5%E5%8A%A8%E8%BD%BD%E5%85%B7"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2025_Toyota_Prius_LE%2C_front_right%2C_09-06-2025.jpg/1280px-2025_Toyota_Prius_LE%2C_front_right%2C_09-06-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "MercurySable99／CC BY-SA 4.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-07-new",
+   "date": "2026-11-07",
+   "kind": "new",
+   "title": "Yamaha RW700 發表",
+   "lede": "Yamaha 全新雙缸新車登場，挑戰 Honda X-ADV。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "Yamaha 正式發表了全新車款 RW700 與 RW700 Explore，搭載 69.3 PS 的雙缸引擎，並且配備了 Y-AMT 自手排系統。這款新車的推出，明顯是衝著市場上的熱門對手 Honda X-ADV而來，展現出強烈的競爭意味。",
+      "這次發表的車型結合了雙缸動力與自手排的便利性，無論是在性能表現還是操作體驗上，都受到車迷的高度關注。這款新車的加入，也讓跨界車款的選擇變得更加豐富。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "SUPERMOTO8",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15LURQVDc2V2wwQXZNMjNKQWhDWGhaRGNNWmZCeUN5THB0a04yUG1hbXdMaTkzVklNMy1rMTJSYWpzcmhsNFozQVhwelZabDExRzFR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-04-lux",
+   "date": "2026-11-04",
+   "kind": "lux",
+   "title": "Pagani Zonda",
+   "lede": "義大利跑車製造商 Pagani 推出的中置引擎跑車，自 1999 年發表以來，生產數量相當稀少。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Pagani Zonda 最初原本要以一級方程式冠軍 Juan Manuel Fangio 為名命名為 Fangio F1，但在他於 1995 年去世後，改以吹拂阿根廷上空的熱氣流 Zonda 風來命名。這台車在 1999 年日內瓦車展首次亮相，車體結構主要採用碳纖維製造，後續也陸續推出雙門硬頂跑車、敞篷車型以及 barchetta 等多種版本。",
+      "在漫長的生產週期中，車型不斷進行改良與進化，例如 Zonda F 進行了廣泛的重新設計，而後續的 Cinque 更採用了結合鈦纖維的 carbo-titanium 材質來增加強度與剛性。許多特殊版本如 Zonda Tricolore 則是為了向義大利特技飛行隊致敬而打造，而 Zonda HP Barchetta 則是作為創辦人 Horacio Pagani 六十歲生日禮物與紀念 Zonda 屆滿十八週年而發表。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "Zonda 在不同車型上擁有各自獨特的外部特徵，例如 Zonda F 配備了額外的頭燈、下進氣壩的新霧燈組、全新車身空氣力學設計與不同側後視鏡。Zonda Cinque 擁有更長的前分流器、側裙、後分流器、保險桿風翼、較平坦的車底以及車頂進氣口。Zonda Tricolore 則擁有未上漆的透明藍色漆面，並帶有紅、白、綠三色條紋，且駕駛座後方配有小型側翼。Zonda HP Barchetta 則具備 barchetta 車身風格、源自 C 組賽車靈感的後輪蓋，以及取自 760 系列車型的後擾流板、進氣口與尾燈。"
+     ]
+    }
+   ],
+   "make": "Pagani",
+   "specs": [
+    [
+     "生產年份",
+     "1999 年至今（截至 2019 年總共建造 140 台）"
+    ],
+    [
+     "車身材質",
+     "主要為碳纖維"
+    ],
+    [
+     "引擎",
+     "Mercedes-Benz / Mercedes-AMG V12 引擎"
+    ],
+    [
+     "變速箱",
+     "五速手排 / CIMA 六速手排 / 六速自手排"
+    ],
+    [
+     "極速",
+     "最高可達 208 mph 或 355 km/h"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Pagani Zonda",
+     "url": "https://en.wikipedia.org/wiki/Pagani_Zonda"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Pagani_Zonda_C12_%27chassis_001%27_Genf_2019_1Y7A5539.jpg/1280px-Pagani_Zonda_C12_%27chassis_001%27_Genf_2019_1Y7A5539.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Alexander Migl／CC BY-SA 4.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-11-01-how",
+   "date": "2026-11-01",
+   "kind": "how",
+   "title": "無段變速箱：沒有固定檔位怎麼換檔",
+   "lede": "無段變速箱是一種能連續改變傳動比的自排系統，讓引擎隨時維持在最有效率的轉速運轉。",
+   "sections": [
+    {
+     "h": "它在做什麼",
+     "p": [
+      "傳統自排或手排變速箱只有固定數量的齒輪檔位，換檔時齒比是一階階跳躍。無段變速箱（CVT）則不同，它能在連續範圍內自由調節傳動比。在良好控制下，無論車子開快開慢，引擎都可以保持在恆定的轉速運轉，讓車輛持續維持在最省油或動力輸出最大的轉速區間。"
+     ]
+    },
+    {
+     "h": "兩組滑輪怎麼變速",
+     "p": [
+      "最常見的設計是用皮帶或鋼帶連接兩組滑輪。每個滑輪都由兩個錐形盤面組成，當兩側盤面靠攏時，帶子會被往外推，運轉半徑就變大；盤面分開時，帶子往內陷，半徑就變小。",
+      "因為帶子長度固定，兩組滑輪必須同時一邊變大、一邊變小，在維持張力的同時平順改變齒比。這種設計理論上結構更簡單，內部零件壽命也可能更長。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "因為沒有傳統齒輪切換的過程，開起來不會有傳統自排換檔太快造成的震動，加速非常平順，也能達到更好的燃油經濟性。但由於傳動時不能打滑，滑輪與鋼帶之間必須承受極大壓力。現代無段變速箱也能透過電子液壓控制滾輪，模擬出幾個固定檔位來換檔。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Continuously variable transmission",
+     "url": "https://en.wikipedia.org/wiki/Continuously_variable_transmission"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E7%84%A1%E6%AE%B5%E8%87%AA%E5%8B%95%E8%AE%8A%E9%80%9F%E5%99%A8"
+    }
+   ],
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/GearBoxRotRotVar.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "imgCredit": "W.Rebel／CC BY 3.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-10-31-new",
+   "date": "2026-10-31",
+   "kind": "new",
+   "title": "Toyota Crown Sport 台灣首發",
+   "lede": "全球首發左駕版 Toyota Crown Sport 在台上市，同步亮相小改款 Crown Crossover。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "本週車壇焦點話題不斷，Toyota 正式在台灣發表全新的 Crown Sport，這也是全球首發的左駕版本，吸引許多車迷的目光。除了這款備受矚目的新車登場，現場也同步亮相了小改款的 Crown Crossover，讓國內消費者有更多元的旗艦車款選擇。",
+      "隨著這兩款新車的發表，總代理也公布了相關的售價與配置資訊，其中 Crown Sport 的售價從 169 萬起跳。對於喜愛 Toyota 旗艦車系的台灣買家來說，這次的新車陣容無疑提供了更豐富且具跑格的全新體驗。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo - 汽機車",
+     "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPWHJiM0pCVlNtejF1NFRNemJxM3h2eXhKVDZiM3dKbF9CMzJKTV9xZUxDOWxvRWMtdVlRSlJuTm5aUHJpeTNqeVdpeTAwVFZtNjUwcWtJOGhraUJONmptdzBaMlhNcXNGMy04bjV1SVUwVWFvU2RZRTgxbDFNNjFWUnhhY0VfMzlwODZEZ09MLUJFSVNnNHpoNU9BbHdINDd4OVdNRThaQlhQWnRQS3lBNGJhc1VMampKOEkzUEc5NFRfcHhhYl9IODN0amVmdzNkenRtSnlwazNGcVI1WGNlcGN3ZG12OHNvTS1seFFsV0l5dk5FWDkya2V2bW94TlFudFZJb2ZGSlpTQzhMVlZBa1BWOW5ILVNrSUMyU3I1UXZyQ21EeEIyZmdtd0VGeUhuSHc3ai1EUHdFNDJNQVdwZlJzSjh6d3RYejM5b3Y0TmtIV2xxMHRoVHJNUkhQYWFvTFhTLTdwdmdhajFnSWhpOWdmbXVRNFhjUC1kMTFvSkhSMWVCUTlscWppUUdXV0NGNVFlQXVhU1poSzd5SEJReW5aRC1hZXNtcFBXb19B?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-28-lux",
+   "date": "2026-10-28",
+   "kind": "lux",
+   "title": "Veyron",
+   "lede": "Bugatti Veyron 是由福斯集團與 Bugatti 開發的中置引擎超級跑車，原版極速達 407 km/h，曾被 BBC 節目 Top Gear 封為十年風雲車。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Bugatti Veyron EB 16.4 的車名是為了紀念法國賽車手皮埃爾·韋隆。「EB」代表創辦人 Ettore Bugatti，「16.4」則指引擎擁有 16 汽缸與四渦輪增壓。",
+      "這輛車由 Hartmut Warkuß 擔任主設計師，福斯集團的 Jozef Kabaň 設計外觀，並搭載 Burmester 音響系統。原版車型的 W16 引擎經德國 TÜV Süddeutschland 認證，可輸出 1,001 PS 馬力與 1,250 N⋅m 扭力。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "當車速達到 220 km/h 時，液壓系統會自動將車身降低，使離地高降至約 9 公分，同時尾翼與擾流板會展開。若要達到絕對極速，車主必須使用專用極速鑰匙，讓尾翼收縮、前進氣擴散器關閉，離地高進一步降至 6.5 公分。在超過 200 km/h 的速度下煞車時，後尾翼也會迅速立起至 55 度角作為空氣煞車使用。"
+     ]
+    }
+   ],
+   "make": "Bugatti",
+   "specs": [
+    [
+     "引擎",
+     "8.0升四渦輪增壓W16汽缸引擎"
+    ],
+    [
+     "馬力",
+     "1001 PS"
+    ],
+    [
+     "扭力",
+     "1,250 N⋅m"
+    ],
+    [
+     "極速",
+     "407 km/h"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Bugatti Veyron",
+     "url": "https://en.wikipedia.org/wiki/Bugatti_Veyron"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%B8%83%E5%8A%A0%E8%BF%AA%E5%A8%81%E9%BE%99"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_%281%29%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg/1280px-Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_%281%29%2C_5._April_2012%2C_D%C3%BCsseldorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "M 93／CC BY-SA 3.0 de，Wikimedia Commons"
+  },
+  {
+   "id": "2026-10-25-how",
+   "date": "2026-10-25",
+   "kind": "how",
+   "title": "再生制軔：煞車時怎麼把動能變回電？",
+   "lede": "它是一種能量回收機制，在減速時把原本會變成廢熱的動能轉為電能儲存起來。",
+   "sections": [
+    {
+     "h": "它在做什麼",
+     "p": [
+      "傳統煞車是透過摩擦力把車輛動能變成廢熱散失掉，再生制軔則是把這股能量攔截下來。在油電車或純電車上，減速時回收能量能提升整體能源效率。另一個好處是能減少傳統煞車碟盤、卡鉗與來令片的磨損，大幅延長機械煞車零件的壽命。"
+     ]
+    },
+    {
+     "h": "怎麼運作",
+     "p": [
+      "它的關鍵是讓電動馬達身兼發電機。當車輛減速時，系統會讓馬達反向運作，利用車輛前進的慣性帶動馬達旋轉並產生反向力矩，在產生阻力讓車輛慢下來的同時發電。",
+      "這些收集來的電能會回傳並儲存到電池、超級電容或飛輪等裝置中，等之後需要加速時再拿來推進車輛。因為需要這套電能架構，所以目前主要應用在純電車與油電車上。"
+     ]
+    },
+    {
+     "h": "開起來有什麼差別",
+     "p": [
+      "再生制軔無法完全取代傳統機械煞車，特別是在低速時制軔效果會減弱，通常需要搭配摩擦煞車才能完全停下或防止在坡道滑動。部分車款如 Chevrolet Bolt 具備單踏板模式，能在平路上完全煞停。不過在單踏板模式下，駕駛在緊急時可能誤踩踏板，且需要大幅減速時，依然要依靠機械煞車來確保安全。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Regenerative braking",
+     "url": "https://en.wikipedia.org/wiki/Regenerative_braking"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%86%8D%E7%94%9F%E5%88%B6%E5%8B%95"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Skoda_03_T_roof.jpg/1280px-Skoda_03_T_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Michal Maňas／CC BY 4.0，Wikimedia Commons"
+  },
+  {
+   "id": "2026-10-24-new",
+   "date": "2026-10-24",
+   "kind": "new",
+   "title": "Porsche Cayenne Electric 台灣上市 398萬起",
+   "lede": "Porsche Cayenne Electric家族在台上市，SUV售價398萬起、Coupé 418萬起。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "關注豪華純電車款的車迷朋友看過來。Porsche 旗下的 Cayenne Electric 家族如今正式在台灣市場發表上市。這次原廠同步帶來不同車體設定的車款選擇，包含標準車格的 SUV 版本，以及外型更具運動跑格線條的 Coupé 版本，讓喜愛 Cayenne 的國內買家能依照個人需求挑選喜愛的車型風格。",
+      "大家最關心的在台建議售價部分，標準休旅設定的 Cayenne Electric SUV 開出 398 萬元起的價格；如果偏好流線跑旅造型，Cayenne Electric Coupé 的建議售價則為 418 萬元起。隨著雙車型陣容同步登台，也讓鎖定頂級純電休旅的台灣消費者有了嶄新選擇。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "U-CAR新聞",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52SzNxNTJiUWxCNTB4NHJTV3FqRWJHdWVYOWlzYjR1cFNFQjlzbG1pX0J1MkNnTUVKUWdFNTRfZENMTEZvNEs2SzdOWjhRX2g0bkFFY1RzNA?oc=5"
+    }
+   ]
+  },
+  {
    "id": "2026-10-21-lux",
    "date": "2026-10-21",
    "kind": "lux",
@@ -537,5 +1443,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-10-21T00:37:16.644Z"
+ "updated": "2026-12-20T00:54:46.208Z"
 }
