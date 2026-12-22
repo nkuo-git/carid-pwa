@@ -13,7 +13,7 @@ permissions:
 jobs:
   web:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,11 +21,12 @@ jobs:
           node-version: "22"
       - name: 版號一致
         run: node scripts/bump-web.mjs --check
-      - name: 裝測試用的瀏覽器
+      - name: 裝測試工具
         working-directory: tests
-        run: |
-          npm install --no-audit --no-fund
-          npx playwright install --with-deps chromium
+        run: npm install --no-audit --no-fund
+      # 用機器上本來就有的 Chrome，不用每次下載瀏覽器
       - name: 每個分頁打開一次
         working-directory: tests
+        env:
+          CHROME_CHANNEL: chrome
         run: npm test

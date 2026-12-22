@@ -2,6 +2,7 @@
 // 外面的網路（Google 字型、Firebase、GitHub、地圖）全部擋掉，所以結果不受網路影響，也不會花到 Gemini 額度。
 //
 //   cd tests && npm install && npx playwright install chromium && npm test
+//   已經有 Chrome 的話可以跳過下載：CHROME_CHANNEL=chrome npm test
 //
 // 這裡測不到、一定要拿真手機試的：辨車（App Check）、登入信、GPS 背景記錄、錄影存相簿、App 內更新、通知。
 
@@ -41,7 +42,8 @@ function check(name, ok, extra = "") {
   if (!ok) failed++;
 }
 
-const browser = await chromium.launch();
+// CHROME_CHANNEL=chrome：用電腦上已經裝好的 Chrome，不用另外下載（GitHub Actions 就是這樣跑）
+const browser = await chromium.launch({ channel: process.env.CHROME_CHANNEL || undefined });
 const context = await browser.newContext({
   viewport: { width: 390, height: 844 },
   hasTouch: true,
