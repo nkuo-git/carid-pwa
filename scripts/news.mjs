@@ -217,7 +217,9 @@ async function gemini(prompt) {
 
   let lastErr;
   for (const model of MODELS) {
-    for (let attempt = 1; attempt <= 3; attempt++) {
+    let busyAttempts = 0;
+    let retriedInvalidJson = false;
+    while (busyAttempts < 3) {
       let res;
       try {
         res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
@@ -234,8 +236,9 @@ async function gemini(prompt) {
       }
       if (res.status === 429 || res.status === 503) {
         lastErr = new Error(`${model} HTTP ${res.status}`);
-        console.log(`::warning::${model} 忙線（${res.status}），35 秒後再試（第 ${attempt} 次）`);
-        await sleep(35000);
+        busyAttempts++;
+        console.log(`::warning::${model} 忙線（${res.status}，第 ${busyAttempts} 次）`);
+        if (busyAttempts < 3) await sleep(35000);
         continue;
       }
       if (!res.ok) {
@@ -244,13 +247,17 @@ async function gemini(prompt) {
         console.log("::warning::" + lastErr.message);
         break;
       }
-      const j = await res.json();
+      const j = await res.json().catch(() => null);
       const text = (j?.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
       const parsed = parseJson(text);
       if (parsed) return parsed;
       lastErr = new Error(`${model} 回傳的不是合法 JSON`);
-      console.log("::warning::" + lastErr.message);
-      break;
+      if (retriedInvalidJson) {
+        console.log(`::warning::${lastErr.message}，換下一個模型`);
+        break;
+      }
+      console.log(`::warning::${lastErr.message}，用同一個模型再試一次`);
+      retriedInvalidJson = true;
     }
   }
   throw lastErr || new Error("Gemini 沒有回應");
