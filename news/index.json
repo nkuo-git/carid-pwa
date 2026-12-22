@@ -2,6 +2,59 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-16-lux",
+   "date": "2026-12-16",
+   "kind": "lux",
+   "title": "Phantom VIII",
+   "lede": "這是現今 Rolls-Royce 的旗艦豪華轎車，自 2017 年登場以來，憑藉極致的寧靜度和魔毯般的乘坐感，被許多汽車媒體譽為世上最好的豪華車。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "Rolls-Royce Phantom VIII 是品牌旗下現行的旗艦車款，也是第一款採用鋁合金太空車架「奢華建築」平台的車型。這套平台後來也用在休旅車 Cullinan 上。動力搭載專屬的 6.75 升 V12 雙渦輪增壓引擎，並搭配會透過 GPS 接收器分析路況來優化換檔的 8 速變速箱。",
+      "在底盤與舒適度方面，它配備了主動防傾桿、自動水平氣壓懸吊，以及會透過擋風玻璃後方立體攝影機預先掃描路況的「Flagbearer」系統，能在時速 100 公里以下預先調整懸吊。它也是第一輛搭載四輪轉向系統的 Rolls-Royce，並使用與 Continental 共同開發、內含泡棉能降低車廂噪音的靜音輪胎。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "Phantom VIII 的外觀設計延續了上一代的前懸短、車頭挺立、長引擎蓋、後移乘員艙以及流線車尾的比例，並保留招牌的對開式車門。它的招牌「帕德生」水箱護罩首次融入周圍車身鈑件中。車內後座上方則有由超過 1500 個光纖元件組成的星空頂篷，營造出夜空星光的效果。"
+     ]
+    }
+   ],
+   "make": "Rolls-Royce",
+   "specs": [
+    [
+     "引擎",
+     "雙渦輪增壓 6.75 升 V12 引擎"
+    ],
+    [
+     "變速箱",
+     "ZF 8 速自排變速箱"
+    ],
+    [
+     "生產年份",
+     "2017 年至今"
+    ],
+    [
+     "組裝地點",
+     "英國西薩塞克斯郡古德伍德"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Rolls-Royce Phantom VIII",
+     "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Phantom_VIII"
+    },
+    {
+     "name": "中文維基百科",
+     "url": "https://zh.wikipedia.org/zh-tw/%E5%8A%B3%E6%96%AF%E8%8E%B1%E6%96%AF%E7%AC%AC%E5%85%AB%E4%BB%A3%E5%B9%BB%E5%BD%B1"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg/1280px-2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Vauxford／CC BY-SA 4.0，Wikimedia Commons"
+  },
+  {
    "id": "2026-12-20-how",
    "date": "2026-12-20",
    "kind": "how",
@@ -1443,5 +1496,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-20T00:54:46.208Z"
+ "updated": "2026-12-22T13:43:32.058Z"
 }

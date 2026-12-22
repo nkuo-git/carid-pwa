@@ -1,6 +1,12 @@
 {
  "used": [
   {
+   "kind": "lux",
+   "k": "Rolls-Royce Phantom VIII",
+   "t": "Phantom VIII",
+   "d": "2026-12-16"
+  },
+  {
    "kind": "how",
    "k": "Disc brake",
    "t": "碟煞：像夾子夾轉盤一樣把車停下來",
