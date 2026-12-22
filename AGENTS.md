@@ -5,7 +5,7 @@ Nick 的 Android App。外殼是很薄的 WebView，畫面全部是這個 repo �
 
 - 網站：<https://nkuo-git.github.io/carid-pwa/>（`main` 的根目錄，沒有 build 步驟）
 - 最新 APK（網址永遠不變）：<https://github.com/nkuo-git/carid-pwa/releases/latest/download/carid.apk>
-- 目前版本：0.16.62（APK 16、網頁 62）
+- 目前版本：0.17.62（APK 17、網頁 62）
 
 動手前先看相關的那一份：
 
