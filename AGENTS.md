@@ -46,6 +46,14 @@ node scripts/bump-web.mjs --check    # 確認版號一致
 cd tests && npm install && npx playwright install --with-deps chromium && npm test
 ```
 
+Codex 雲端環境預設在工作時不能上網，所以測試工具要在環境的 setup script 先裝好（不用任何 Secret）：
+
+```bash
+cd tests && npm install && npx playwright install --with-deps chromium
+```
+
+裝不起來就開 PR，讓 GitHub Actions 的「檢查」跑。
+
 - 只改文件、`scripts/`、`news/`、`android/` 不用加網頁版號。
 - 推到 GitHub 後，Actions 的「檢查」會再跑一次；動到 `android/**` 的 PR 會另外試編一次 APK（不發行）。
 - 畫面有改就在 390×844 和橫的 844×390 都截圖看過。很多錯只有看圖才抓得到。
