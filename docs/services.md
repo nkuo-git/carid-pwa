@@ -16,7 +16,7 @@
 | --- | --- |
 | `CARID_KEY_PASS` | APK 簽章密碼 |
 | `GEMINI_API_KEY` | 車訊產生器用的 Gemini 金鑰（跟辨車那條路是分開的） |
-| `CARID_KEYSTORE_B64` | 金鑰庫檔的 base64，PR #1 合併後才需要 |
+| `CARID_KEYSTORE_B64` | 金鑰庫檔（`carid.jks`）的 base64 |
 
 Secrets 只給 GitHub Actions 用。Codex 的環境不需要放任何一個。
 

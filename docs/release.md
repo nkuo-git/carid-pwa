@@ -44,13 +44,25 @@ App 每小時最多問一次 GitHub 有沒有新的 Release，有就跳一條。
 
 **apk-4 起一直是同一把，永遠不要換。** 別名 `carid`，效期到 2056 年。
 
-- 金鑰庫：`android/keystore/carid.jks`（目前在 repo 裡，有密碼保護）
-- 密碼：GitHub Secret `CARID_KEY_PASS`。存進去後誰都讀不出來，只有 Nick 自己的備份有。
+- 金鑰庫：GitHub Secret `CARID_KEYSTORE_B64`（`carid.jks` 的 base64）。檔案不在 repo 裡，`.gitignore` 會擋。
+- 密碼：GitHub Secret `CARID_KEY_PASS`（金鑰庫和金鑰同一組）。
+- 兩個 Secret 存進去後誰都讀不出來，只有 Nick 自己的備份有。舊的金鑰庫檔還留在 Git 歷史裡，有密碼保護，不要為了它改寫歷史。
 - SHA-256：`EC:DD:F4:E8:15:9D:CC:6A:25:08:53:A3:73:A6:00:ED:AD:21:10:B3:E8:4A:C7:DF:1C:10:6F:F4:C9:74:DF:FB`
 - SHA-1：`ED:82:DC:04:A4:29:26:58:31:CD:1B:B1:9E:2D:95:38:E9:83:6A:8A`
 
 確認某個 APK 是不是同一把：`apksigner verify --print-certs carid.apk`。`keytool -printcert -jarfile` 讀不到，因為只有 v2 簽章。
 
-目前的 workflow 有個陷阱：拿不到 `CARID_KEY_PASS` 時會改用臨時的 debug 簽章，而且照樣發行。[PR #1](https://github.com/nkuo-git/carid-pwa/pull/1) 修掉這件事，狀態見 [backlog.md](backlog.md)。
+建置時 workflow 寫出 `android/app/carid-release.jks` 和 `android/key.properties`，`build.gradle` 讀後者來簽。少了任何一個 Secret 就直接失敗，不會改用 debug 簽章，也不會自己產新的金鑰。編完會用 `apksigner` 比對上面的 SHA-256，不一樣就不發行。
+
+自己電腦上要編正式版：把金鑰庫放到 `android/app/carid-release.jks`，再建 `android/key.properties`：
+
+```
+storeFile=carid-release.jks
+storePassword=（密碼）
+keyAlias=carid
+keyPassword=（密碼）
+```
+
+只是要確定編得過，用 `./gradlew assembleDebug` 就好，不用金鑰。
 
 手機的 Play Protect 每次問要不要掃描，是因為 App 不是從 Play 商店裝的，跟金鑰無關。
