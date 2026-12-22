@@ -1,0 +1,25 @@
+name: 試編外殼
+
+# PR 動到 android/ 時先編一次 debug 版，確定編得過。不簽正式金鑰、不發行。
+on:
+  pull_request:
+    paths:
+      - "android/**"
+      - ".github/workflows/android*.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: 編譯
+        working-directory: android
+        run: ./gradlew --no-daemon assembleDebug
