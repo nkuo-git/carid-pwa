@@ -2,6 +2,63 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-23-lux",
+   "date": "2026-12-23",
+   "kind": "lux",
+   "title": "SF90 Stradale",
+   "lede": "這是一台結合賽車技術與環保概念的插電式油電混合跑車，名字中的 90 代表法拉利賽車隊的 90 週年。",
+   "sections": [
+    {
+     "h": "為什麼值得認識",
+     "p": [
+      "SF90 Stradale 是義大利車廠 Ferrari 推出的中置引擎插電式混合動力跑車。車名中的 Stradale 在義大利文中有「為道路而生」的意思。這台車搭載了雙渦輪增壓 V8 引擎與三具電動馬達，能爆發出強悍的動力，並配備全新的 8 速雙離合器變速箱。變速箱因為沒有專屬的倒車檔，倒車的工作是由前軸的電動馬達來負責，這讓變速箱更加輕巧。",
+      "在操控與性能方面，它具備四種透過方向盤上的 eManettino 旋鈕切換的駕駛模式，從純電行駛到發揮動力極限的 Qualify 模式都有。它同時擁有先進的 eSSC 電子側滑控制系統與線傳煞車系統，結合了傳統油壓煞車與電動馬達，提供出色的動能回收與扭力分配。截至 2020 年，它是 Ferrari 在 Fiorano 賽道上最快的市售車，也曾在 Top Gear 測試賽道創下最快單圈紀錄。"
+     ]
+    },
+    {
+     "h": "在路上怎麼認出它",
+     "p": [
+      "這台車的外觀融合了太空船與賽車的設計理念，採用 cab-forward 前傾式座艙設計，車尾線條讓人想起 1960 年代的 330 P3/4，並保留了法拉利經典的飛拱設計與儘量降低的引擎蓋來優化空氣力學。它的車尾主動式尾翼應用了源自一級方程式賽車的 DRS 拖曳力減低系統，透過電動致動器來最大化下壓力。車頭則配置了法拉利渦流產生器的進化版本，能產生強大的下壓力。"
+     ]
+    }
+   ],
+   "make": "Ferrari",
+   "specs": [
+    [
+     "引擎與馬達",
+     "雙渦輪增壓 V8 引擎搭配三具電動馬達"
+    ],
+    [
+     "最大馬力",
+     "1,000 PS (986 hp)"
+    ],
+    [
+     "最大扭力",
+     "800 N⋅m (590 lb⋅ft)"
+    ],
+    [
+     "0–100 km/h 加速",
+     "2.5 秒"
+    ],
+    [
+     "極速",
+     "340 km/h (211 mph)"
+    ],
+    [
+     "純電續航里程",
+     "26 km (16 miles)"
+    ]
+   ],
+   "sources": [
+    {
+     "name": "維基百科：Ferrari SF90 Stradale",
+     "url": "https://en.wikipedia.org/wiki/Ferrari_SF90_Stradale"
+    }
+   ],
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Red_2019_Ferrari_SF90_Stradale_%2848264238897%29_%28cropped%29.jpg/1280px-Red_2019_Ferrari_SF90_Stradale_%2848264238897%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "imgCredit": "Alexandre Prevot from Nancy, France／CC BY-SA 2.0，Wikimedia Commons"
+  },
+  {
    "id": "2026-12-16-lux",
    "date": "2026-12-16",
    "kind": "lux",
@@ -1496,5 +1553,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-22T13:43:32.058Z"
+ "updated": "2026-12-23T02:20:31.381Z"
 }

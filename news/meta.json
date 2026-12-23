@@ -2,6 +2,12 @@
  "used": [
   {
    "kind": "lux",
+   "k": "Ferrari SF90 Stradale",
+   "t": "SF90 Stradale",
+   "d": "2026-12-23"
+  },
+  {
+   "kind": "lux",
    "k": "Rolls-Royce Phantom VIII",
    "t": "Phantom VIII",
    "d": "2026-12-16"
