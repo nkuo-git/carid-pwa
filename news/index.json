@@ -2,6 +2,28 @@
  "v": 1,
  "items": [
   {
+   "id": "2026-12-26-new",
+   "date": "2026-12-26",
+   "kind": "new",
+   "title": "最親民的賓利純電休旅 Bentley Torcal 登台",
+   "lede": "最親民的賓利來了！首款純電休旅 Bentley Torcal 正式登台亮相。",
+   "sections": [
+    {
+     "h": "",
+     "p": [
+      "這禮拜汽車界有項備受關注的焦點話題，就是備受矚目的首款純電休旅 Bentley Torcal 正式登台亮相。這款車被形容為最親民的賓利選擇，在台灣市場開出 1,068 萬元起的價格，吸引了許多車迷的目光。",
+      "隨著電動車市場持續發展，頂級豪華品牌也積極推出純電新車。這款全新登場的純電休旅結合了品牌一貫的奢華質感與現代電動科技，為喜愛高階休旅車的買家提供全新的選擇。"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Yahoo - 汽機車",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOc2dXYURpODJkbGVLWGduVlFpeTFoNVkxSFh1a2tWa0FKSzhmbXJlU0VVRHB6RHFJc1I0Zzl5ZVhRcU01aVJXQlFwVmZwRm5TQmV2RnlZdWdMeW5RZVZHYTNISXA5RGc5N0pCZ2NOX1J6cFRoeWl0R0lHdGJ1NTJoeTdqT2luNllpWmhNWHhhSlhiNTBEM1hOb240NENsVXlPWFhqTGNkSmhFem9kalRhSlRQMXlld1RoNExFWlVWNDBSSnNKSGFCWDFDNDlSaGpRUkJVVUl3OVg3b0hncFROeU5IMEVCb2tTSEQ4REVYMWtfRG1QTHpkd2pXZHpRQUEtbFp5X1JwalZkdzJaZkphTjR6TktQeDZjTmxR?oc=5"
+    }
+   ]
+  },
+  {
    "id": "2026-12-23-lux",
    "date": "2026-12-23",
    "kind": "lux",
@@ -1553,5 +1575,5 @@
    "imgCredit": "Mr.choppers／CC BY-SA 3.0，Wikimedia Commons"
   }
  ],
- "updated": "2026-12-23T02:20:31.381Z"
+ "updated": "2026-12-26T02:19:52.457Z"
 }
